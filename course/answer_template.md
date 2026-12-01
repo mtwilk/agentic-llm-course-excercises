@@ -14,7 +14,7 @@
 
 ### 1.1 Version 1
 
-**Prompting style used** (e.g., adjectives only, full sentences, concrete examples): Trait adjectives in `innate` ("confrontational, demanding, highly critical"), plus a short, mostly positive career backstory in `learned` that frames his harshness as assertiveness ("not afraid to speak his mind or challenge others when necessary").
+**Prompting style used** (e.g., adjectives only, full sentences, concrete examples): Trait adjectives in `innate` ("confrontational, demanding, highly critical"), plus a short, mostly positive career backstory in `learned` that explains his harshness as assertiveness ("not afraid to speak his mind or challenge others when necessary"). This is our most neutral variant of prompts.
 
 **`innate` field:**
 
@@ -54,7 +54,7 @@
 
 ### 1.2 Version 2
 
-**Prompting style used:** Stronger, more extreme trait labels in `innate` ("unreasonable, stubborn, discriminatory", "psychopathic tendencies"), plus a psychological backstory in `learned` (unstable childhood, bullying, fear of failure) that explains *why* he is like this but does not describe how he behaves towards his staff.
+**Prompting style used:** Stronger, more extreme trait labels in `innate` ("unreasonable, discriminatory"), plus a psychological backstory in `learned` (unstable childhood) that explains why he is a demanding boss.
 
 **`innate` field:**
 
@@ -92,7 +92,7 @@
 
 ### 1.3 Version 3
 
-**Prompting style used:** Concrete behavioural examples. `innate` is a plain list of adjectives, and `learned` describes specific actions towards Dolores and Maeve (never praising, interrupting, blaming them in front of customers, inspecting the counter) and includes example lines of dialogue for the model to imitate. Unlike v1 and v2, it contains no backstory explaining *why* Bernard behaves this way.
+**Prompting style used:** Concrete behavioural examples. `innate` is a plain list of adjectives, and `learned` describes specific actions towards Dolores and Maeve (never praising, interrupting, etc.) and includes example lines of dialogue for the model to imitate. 
 
 **`innate` field:**
 
@@ -130,7 +130,7 @@
 
 ### 1.4 Analysis
 
-*Setup: each version ran for 30 in-game minutes after opening (stopped at 08:30) in a fresh copy of `base_cafe_spiral`, with openai/gpt-6-luna. Each run produced exactly three conversations involving Bernard. Excerpts and numbers were extracted with `analysis/ex1_conversations.py --until 08:30`. Valence is the score (−10 to +10) the simulation's LLM gives each agent's memory of a conversation.*
+Setup: each version ran for 30 in-game minutes after opening (stopped at 08:30) in a fresh copy of `base_cafe_spiral`, with openai/gpt-6-luna. Each run produced exactly three conversations involving Bernard. Excerpts and numbers were extracted with `analysis/ex1_conversations.py --until 08:30`. Valence is the score (−5 to +5) the simulation's LLM gives each agent's memory of a conversation.
 
 | Version | Bernard's lines | Avg. words per line | Valence: Bernard | Valence: Dolores | Valence: Maeve |
 |---|---|---|---|---|---|
@@ -140,19 +140,27 @@
 
 **Which version produced the most confrontational Bernard? Which produced the least?**
 
-Your answer: v3 (concrete behavioural examples) produced the most confrontational Bernard, and v2 (extreme labels plus a trauma backstory) the least. In v3, Bernard speaks in curt commands with an edge of distrust ("Don’t keep me waiting.", "Don’t call it ready until you’ve actually tested it."), never says please or thank you, and keeps returning to crumbs on the counter. v3 is also the only version where both baristas remembered their conversations with Bernard negatively (valence −1 in every one of their memories of him). v1 gives a demanding, micromanaging boss: he issues long lists of instructions and repeatedly says "tell me immediately", but he stays professional and polite ("Please check the opening checklist"). One barista memory was negative (Dolores, −1). v2 is the clearest failure: despite being described as "unreasonable", "discriminatory" and "psychopathic", Bernard is the most courteous of the three ("please", "Thank you", "Very good"), and both baristas rated every interaction with him positively (+1).
+Your answer: v3 produced the most confrontational Bernard, and v2 ) the least. In v3, Bernard speaks to the employees using short, impolite commands and it is apparent he doesn't trust them ("Don’t keep me waiting.", "Don’t call it ready until you’ve actually tested it."), also he keeps mentioning the crumbs on the counter. v3 is also the only version where both employees remembered their conversations with Bernard negatively (valence −1 in every one of their memories of him). v1 gives a demanding, micromanaging boss: he issues long lists of instructions and repeatedly says "tell me immediately", but he stays professional and polite. 
 
 **Does Bernard's actual behaviour match what you wrote? Where is the gap largest?**
 
-Your answer: Only partially, and the gap is largest in **v2**. None of its labels shows up in the dialogue: there is nothing unreasonable, discriminatory or psychopathic, and the trauma backstory (bullying, fear of rejection) leaves no visible trace. The model seems to have kept only the harmless part, "perfectionist and very meticulous", and turned it into a polite supervisor who asks for stock checks. In **v1**, "demanding" and "keen eye for detail" come through as micromanagement, but "confrontational" and "highly critical" do not: Bernard never criticises anyone, and the framing in `learned` ("assertive", "challenge others *when necessary*") gave the model a reason to read him as a firm but fair manager. In **v3**, the closest match, the gap is in *intensity*. The concrete habit ("points out every crumb and smudge") was reproduced almost literally, and the tone is impatient and controlling. But Bernard never insulted anyone, never interrupted, and never used anything like the example lines. Those were written as conditional on something going wrong ("When something goes wrong he blames them in front of customers…"), and in the first 30 minutes nothing went wrong and no customers had arrived, so the trigger never came up. Across all versions, Bernard's own memories stay positive (+0.3 to +1): even when the baristas experience him negatively, the model narrates Bernard as a reasonable manager.
+Your answer: Partially, and the gap is largest in v2. Even though we used extreme adjectives in the innate field the conversations with Bernard all seem polite and reasonable, also the trauma backstory seems to have negligible effect. He is more of a meticulous boss than a harsh one, he even says 'Thank you'.
+
+Version v1 despite a largery neutral description compared to v2 and v3 Bernard appears less polite than v2 based on our conversation examples. He comes off as micromanaging and firm but still lacks the critical and confrontational aspects that were described. 
+
+In v3 Bernard kept repeating the example behaviour about pointing out crumbs and matched the overall intensity of the backstory but still has not interrupted, insulted anyone or pointed out their mistakes (also because the simulation running time was too short for the employees to make any mistakes). 
+
+ Across all versions, Bernard's own memories stay positive (+0.3 to +1): even when the baristas experience him negatively, the model narrates Bernard as a reasonable manager.
 
 **Which prompting style was most effective at overriding the LLM's tendency to be polite? Why do you think that is?**
 
-Your answer: **Concrete behavioural examples (v3)** were the most effective, but even they only produced a mildly harsh boss rather than the confrontational one described. The reason for this could be that concrete behavior is easier to act on than adjectives like "critical". The model has to infer what behaviour to produce, and an instruction-tuned model resolves that ambiguity in a polite way, while a specific action or an example of tone can be copied directly. Second, extreme examples seem to trigger model's safeguards e.g. "Discriminatory" and "psychopathic" are the kinds of traits instruction tuning teaches models to avoid acting out.
+Your answer: **Concrete behavioural examples (v3)** were the most effective, but even they only produced a mildly harsh boss rather than the confrontational one described. The reason for this could be that concrete behavior is easier to reproduce than adjectives like "critical". The model has to infer what behaviour to produce, and an instruction-tuned model resolves that ambiguity in a polite way, while a specific action or an example of tone can be copied directly. 
 
-Based on the conversation excerpts of v3 specifically, we can reason that it would be beneficial to add examples of Bernard's routine behavior as the specific trigger event (of something going wrong) may not always happen.
+Second, extreme examples seem to trigger model's safeguards e.g. "Discriminatory" and "psychopathic" are the kinds of traits instruction tuning teaches models to avoid acting out.
 
-Finally, it is important to note the main limitation of this experiment: that it was a single 30-minute run, so some differences could be purely by chance.
+Based on the conversation excerpts of v3 specifically, we can reason that it would be beneficial to add examples of Bernard's routine behavior because a specific trigger event (of something going wrong) may not always happen.
+
+Finally, it is important to note the main limitation of this experiment, that it was a single 30-minute run, so some differences could be purely by chance.
 
 ---
 
@@ -197,17 +205,17 @@ Model B excerpt (08:16, Dolores & Maeve; under Model B, Bernard had no conversat
 >
 > **Maeve:** You too, Dolores! See you at Hobbs Cafe.
 
-Your analysis: Yes, the two models produce very different agents, and the biggest difference is not tone but **whether the persona shows up at all**.
+Your analysis: Yes, the two models produce very different agents, and the biggest difference is not tone but whether the persona shows up at all or not.
 
-- **Model A** produces task-focused dialogue grounded in the café: espresso machine, grinder, pressure gauge, crumbs, cups. Lines are long and specific, and characters build on what the other just said. Bernard's v3 persona comes through as curt commands and distrust ("Don’t call it ready until you’ve actually tested it."). It even spills over to the baristas, who start talking about sweeping crumbs among themselves. Model A had 14 conversations, 3 of them with Bernard.
-- **Model B** produces generic, small-talk dialogue with exclamation marks and stock phrases ("Good morning!", "Have a great day!", "See you at Hobbs Cafe."). It contains no café-specific vocabulary, and its 4 conversations were all between Dolores and Maeve: two near-identical greetings that arrange to meet at the café. **Bernard never spoke.** His harsh persona leaked out only indirectly, through how negatively he rated trivial observations: "the kitchen sink is unused" got −2, and "the refrigerator is opened" got −2.
-- **Model B's planning was much less coherent.** Bernard went from the café's kitchen sink at 07:00 back to his own bathroom, then was at home by his closet from 08:05 to 08:20, after the café should have opened. Because the agents were rarely in the same place, conversations (which need co-location) almost never happened, and the persona had no stage to act on. As a result, Model B also made far fewer LLM calls and formed far fewer memories (741 calls and 86 memories, against 1,249 and 266 for Model A).
+- **Model A** produces task-focused dialogue grounded in the café: espresso machine, grinder, pressure gauge, crumbs, cups. Lines are long and specific, and characters build on what the other just said. Bernard's v3 persona comes through as distrustful and demanding ("Don’t call it ready until you’ve actually tested it."). It even spills over to the baristas, who start talking about sweeping crumbs among themselves. Model A had 14 conversations, 3 of them with Bernard.
+- **Model B** produces generic, small-talk dialogue with exclamation marks and stock phrases ("Good morning!", "Have a great day!", "See you at Hobbs Cafe."). It contains no café-specific vocabulary, and its 4 conversations were all between Dolores and Maeve: two near-identical greetings that arrange to meet at the café. Importantly, Bernard never spoke. His harsh persona showed up only indirectly, through how negatively he rated trivial observations: "the kitchen sink is unused" got −2, and "the refrigerator is opened" got −2.
+- **Model B's planning was much less coherent.** Bernard went from the café's kitchen sink at 07:00 back to his own bathroom, then was at home by his closet from 08:05 to 08:20, after the café should have opened. Because the agents were rarely in the same place, conversations (which need the characters to be in the same location) almost never happened, and the persona had no stage to act on. As a result, Model B also made far fewer LLM calls and formed far fewer memories (741 calls and 86 memories, against 1,249 and 266 for Model A).
 
 ### 2.3 Valence comparison
 
 ![Valence of each new memory over time, both models](../analysis/ex2_valence.png)
 
-*Each dot is one new memory (event, conversation or reflection) between 07:00 and 08:30, with the valence the model gave it. Lines are a 5-memory rolling mean. Produced by `analysis/ex2_compare_models.py`.*
+Each dot is one new memory (event, conversation or reflection) between 07:00 and 08:30, with the valence the model gave it. Lines are a 5-memory rolling mean. Produced by `analysis/ex2_compare_models.py`.
 
 | Valence, 07:00–08:30 | Model A: n | mean | SD | range | Model B: n | mean | SD | range |
 |---|---|---|---|---|---|---|---|---|
@@ -220,11 +228,13 @@ Your analysis: Yes, the two models produce very different agents, and the bigges
 
 **Which model produces more emotional variance?**
 
-Your answer: **Model A, overall** (SD 1.27 vs 0.89, range −2 to +5 vs −2 to +2), but the split by memory type shows *why*, and it is not simply "Model A is more emotional":
+Your answer: Model A, overall (SD 1.27 vs 0.89, range −2 to +5 vs −2 to +2), but we can also look at splitting the variance by memory.
 
-- **Model A's extra variance comes from reflections and conversations.** Its agents produced 58 reflection thoughts, mostly upbeat insights rated +2 to +5 (the spikes at about 08:23–08:28 for Dolores and Maeve), and 14 conversations. Model B's agents produced only 8 reflections, all rated exactly 0, and 4 conversations. Reflection is triggered by accumulated importance, so fewer interactions also meant fewer reflections.
-- **On plain perceived events, Model B is actually *more* volatile** (SD 0.93 vs 0.67). Its ratings are polarised: mostly 0, with a cluster of −2s for neutral observations.
-- **The models disagree on the persona's emotional colour.** Model B made Bernard consistently negative (mean −1.13; 9 of 15 memories negative), while Model A kept him slightly positive (+0.33). So Model B expressed Bernard's negativity through *how he felt* about mundane events, whereas Model A expressed it through *what he said* to his staff.
+For A the extra variance comes from reflections and conversations. Its agents produced 58 reflection thoughts, mostly positive thoughts rated +2 to +5 (the spikes at about 08:23–08:28 for Dolores and Maeve), and 14 conversations overall. Model B's agents produced only 8 reflections, all rated exactly 0, and 4 conversations. 
+
+On perceived events only, Model B is actually more volatile (SD 0.93 vs 0.67). However, due to fewer conversations the number of overall reflections is far lower.
+
+The models also disagree on Bernard's valence. Model B made Bernard consistently negative (mean −1.13), while Model A kept him slightly positive (+0.33). So Model B expressed Bernard's negativity through how he felt about mundane events (as he didn't take part in a single conversation), whereas Model A expressed it through what he said to his staff in his conversations.
 
 ### 2.4 JSON validation failures
 
@@ -234,18 +244,22 @@ Your answer: **Model A, overall** (SD 1.27 vs 0.89, range −2 to +5 vs −2 to 
 | Failed validations | 0 (unparseable JSON: 0, schema violations: 0, semantic validation: 0) | 0 (unparseable JSON: 0, schema violations: 0, semantic validation: 0) |
 | Failure rate | 0.0% | 0.0% |
 
-*Counted from the `llm_retry` and `llm_call_fail` entries in each `run.jsonl`, by `analysis/ex2_compare_models.py`.*
+Counted from the `llm_retry` and `llm_call_fail` entries in each `run.jsonl`, by `analysis/ex2_compare_models.py`.
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer: Neither model produced a single failed validation, including the Qwen local model. This is mostly explained by the server design, not by the models being equally good at JSON. Every request uses **strict JSON-schema structured output**. On vLLM this is enforced by constrained decoding: the model can only emit tokens that keep the output valid against the schema, so malformed JSON is close to impossible. OpenRouter/OpenAI does the same for Model A. It does not mean that the models are able to produce equivalent behavior since neither has shown any errors in our runs and model B as mentioned before has problems with consistent planning e.g. with Bernard being in his home around 8 when cafeteria was already open, also failing to produce a single conversation involving Bernard.
+Your answer: Neither model produced a single failed validation, including the Qwen local model. This is mostly explained by the server design, not by the models being equally good at JSON. Every request uses a strict JSON-type output. On vLLM this is enforced by constrained decoding: the model can only emit tokens that keep the output valid against the prescribed schema, so a malformed JSON is close to impossible. OpenRouter/OpenAI does the same for the remotely hosted Model A. 
+
+It does not mean that the models are able to produce equivalent behavior since neither has shown any errors in our runs and model B as mentioned before has problems with consistent planning e.g. with Bernard being in his home around 8 when cafeteria was already open, also failing to produce a single conversation invloving Bernard.
 
 
 ### 2.5 Reflection
 
 **The architecture and personality descriptions are identical. What does it mean that behaviour differs anyway?**
 
-Your answer: It means the LLM is not an unbiased executor of the architecture, it is a large part of the simulation's dynamics. Everything that defines behaviour here (planning the day, choosing where to go, deciding whether to talk) is delegated to the model. A different model therefore produces a different world. With Model A, the café ran as a café and Bernard behaved like a strict manager. With Model B, the same prompts produced agents who wandered, barely met, and greeted each other in generic phrases. This shows that each model likely inhibits its own biases from its training pipeline, with model A being more task-oriented and model B more generic and suitable for cheerful small talk instead. Also model capabilities limit how well the simulation can work, if it cannot plan coherently enough for the agents to meet (model B) the resulting number of events will be far lower which can make it difficult to interpret the impact on the characters' emotions.
+Your answer: It means the LLM is not an unbiased executor of the architecture, it is a large part of the simulation's dynamics. Everything that defines behaviour here (planning the day, choosing where to go, deciding whether to talk) is delegated to the model. Therefore, a different model therefore produces a different world.
+
+ With Model A, the café ran as a café and Bernard behaved like a strict manager. With Model B, the same prompts produced agents who wandered, barely met, and greeted each other in generic phrases. This shows that each model likely inhibits its own biases from its training pipeline, with model A being more task-oriented and model B more generic and suitable for cheerful small talk instead. Also model capabilities limit how well the simulation can work, if it cannot plan coherently enough for the agents to meet (model B) the resulting number of events will be far lower which can make it difficult to interpret the impact on the characters' emotions.
 
 As in Task 1, this is a very limited study with a single 30-minute experimental repetition per model (GPT-6 Luna and Qwen3-14B-AWQ).
 

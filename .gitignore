@@ -110,10 +110,8 @@ frontend_server/storage/test*
 frontend_server/storage/base_cafe_spiral_*
 !frontend_server/storage/base_cafe_spiral
 !frontend_server/storage/base_cafe_spiral_full
-
-# commented this out so that simulation files are pushed to the repo
-# simulation/*
-# !simulation/base_cafe_spiral/
+simulation/*
+!simulation/base_cafe_spiral/
 __debug_bin*
 
 # Server backups (written to <run>/_state/ in the repo root when BACKUP_DIR is unset)
@@ -134,3 +132,7 @@ logs/*/console_*.log
 /ex3_bernard_v4/
 /ex4_plan_rules/
 analysis/ex4_planning_rules.txt
+
+
+# Server backups (written to <run>/_state/ in the repo root when BACKUP_DIR is unset)
+*/_state/
