@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating post-break cup and lid inventory and counter-cleaning tasks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard. I’ve been on my lunch break, but I can check the counter and cup and lid stock before the rush picks up. Is there anything you’d like me to start with?"
+        ],
+        [
+          "Bernard Lowe",
+          "Finish your lunch break first. Afterward, check the cup and lid stock, then clear and wipe the counter. Give me the counts when you’re done—I’ll inspect the surfaces myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish my break, then count the cups and lids, clear and wipe the counter, and bring you the counts when I’m done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        23
+      ],
+      "pronunciato": "🍽️💧",
+      "description": "taking a break and having a meal at Hobbs Cafe (drinking water) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "delegating post-break cup and lid inventory and counter-cleaning tasks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Bernard. I’ve been on my lunch break, but I can check the counter and cup and lid stock before the rush picks up. Is there anything you’d like me to start with?"
+        ],
+        [
+          "Bernard Lowe",
+          "Finish your lunch break first. Afterward, check the cup and lid stock, then clear and wipe the counter. Give me the counts when you’re done—I’ll inspect the surfaces myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish my break, then count the cups and lids, clear and wipe the counter, and bring you the counts when I’m done."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:47:50"
+  }
+}

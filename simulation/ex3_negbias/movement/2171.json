@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🍽️🧽",
+      "description": "eating lunch (wiping the eating area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        25
+      ],
+      "pronunciato": "🍽️↩️",
+      "description": "taking a break and having a meal at Hobbs Cafe (returning to the work area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        25
+      ],
+      "pronunciato": "🍱💼",
+      "description": "Taking a lunch break during her shift (returning to the work area) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:00:50"
+  }
+}

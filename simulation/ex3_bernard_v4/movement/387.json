@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🔑",
+      "description": "opening Hobbs Cafe and preparing the counter for service (unlocking the cafe and switching on the lights) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a milk and counter check and reporting their findings to Bernard @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Glad you made it. Bernard asked me to check the milk and clean the counter when we got in—shall we take care of those before the shift gets busy?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Yes, let’s check the milk and clean the counter before things get busy. We should note what we find so I can report back to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good idea. I’ll check the milk while you look over the counter, and we can note anything that needs attention for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll check the counter carefully and make a note of anything that needs attention. Let me know what you find with the milk, and we’ll report it to Bernard together."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll check the date and condition of the milk, then let you know what I find so we can pass everything along to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’m checking the counter now and will note anything that needs attention. Let’s compare notes once you’ve checked the milk."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’m checking the date and condition now, and I’ll bring you what I find so we can compare notes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll write down what I found on the counter, and once you’re finished checking the milk, we can give Bernard a clear update."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished checking the milk and noted its date and condition. What did you find on the counter? Then we can give Bernard our update."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found a few spots on the counter that need another wipe, so I’ve noted that. Let’s put that alongside your milk check and give Bernard a clear update."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s tell Bernard together: I’ve checked and noted the milk’s date and condition, and you found a few spots that need another wipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, let’s tell Bernard now. I’ll mention the spots that need another wipe, and you can share what you found about the milk."
+        ],
+        [
+          "Maeve Millay",
+          "All right. Bernard, I’ve checked the milk and noted its date and condition, and Dolores found a few spots on the counter that need another wipe."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a milk and counter check and reporting their findings to Bernard @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Glad you made it. Bernard asked me to check the milk and clean the counter when we got in—shall we take care of those before the shift gets busy?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Yes, let’s check the milk and clean the counter before things get busy. We should note what we find so I can report back to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Good idea. I’ll check the milk while you look over the counter, and we can note anything that needs attention for Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll check the counter carefully and make a note of anything that needs attention. Let me know what you find with the milk, and we’ll report it to Bernard together."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll check the date and condition of the milk, then let you know what I find so we can pass everything along to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’m checking the counter now and will note anything that needs attention. Let’s compare notes once you’ve checked the milk."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’m checking the date and condition now, and I’ll bring you what I find so we can compare notes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll write down what I found on the counter, and once you’re finished checking the milk, we can give Bernard a clear update."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished checking the milk and noted its date and condition. What did you find on the counter? Then we can give Bernard our update."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found a few spots on the counter that need another wipe, so I’ve noted that. Let’s put that alongside your milk check and give Bernard a clear update."
+        ],
+        [
+          "Maeve Millay",
+          "Good. Let’s tell Bernard together: I’ve checked and noted the milk’s date and condition, and you found a few spots that need another wipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, let’s tell Bernard now. I’ll mention the spots that need another wipe, and you can share what you found about the milk."
+        ],
+        [
+          "Maeve Millay",
+          "All right. Bernard, I’ve checked the milk and noted its date and condition, and Dolores found a few spots on the counter that need another wipe."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:03:30"
+  }
+}

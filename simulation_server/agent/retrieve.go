@@ -147,6 +147,12 @@ func absolute[K comparable, V float32 | float64](m map[K]V) map[K]V {
 	return out
 }
 
+// EX3: the beta multiplier of valence-weighted retrieval. Nothing here makes a
+// memory negative -- the valence was already scored when the memory was formed
+// (see percieve.go). This only makes an already-negative memory score higher, so
+// it is retrieved more often and feeds more of the agent's later planning and
+// reflection. With negativity_bias = 1.5 (Dolores) a negative memory's valence
+// score counts 1.5x; with 1.0 (Maeve, the default) this function is a no-op.
 func negativityBias(p *Persona, m map[memory.NodeId]float64) map[memory.NodeId]float64 {
 	out := make(map[memory.NodeId]float64, len(m))
 
@@ -248,6 +254,10 @@ func (p *Persona) retrieveForFocalPoints(focalPoints []string, retrievalOpts ...
 		importanceScores = normalizeMap(importanceScores, 0, 1)
 		relevanceScores := extractRelevance(p, nodes, focalPoint)
 		relevanceScores = normalizeMap(relevanceScores, 0, 1)
+		// EX3: the V term of the retrieval score, built in four steps: read each
+		// memory's valence, take its absolute value (so strongly positive and
+		// strongly negative both start out as "emotionally charged"), normalise to
+		// 0..1, then break the symmetry by multiplying the negative ones by beta.
 		valenceScores := extractValence(p, nodes)
 		valenceScores = absolute(valenceScores)
 		valenceScores = normalizeMap(valenceScores, 0, 1)
@@ -258,6 +268,10 @@ func (p *Persona) retrieveForFocalPoints(focalPoints []string, retrievalOpts ...
 		// NOTE(Friso): These weights come directly from the original code
 		weights := struct{ recency, importance, relevance, valence float64 }{1, 1, 1, 1}
 
+		// EX3: valence is the fourth term of the retrieval score. p.state.ValenceWeight
+		// is valence_w in scratch.json: 1 for Dolores, 0 for Maeve and Bernard, and a 0
+		// cancels the whole term, which is how the standard architecture switches the
+		// bias off without any code change.
 		for key := range recencyScores {
 			out[key] = recencyScores[key]*weights.recency*p.state.RecencyWeight +
 				importanceScores[key]*weights.importance*p.state.ImportanceWeight +

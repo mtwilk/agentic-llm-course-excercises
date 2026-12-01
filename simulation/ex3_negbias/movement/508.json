@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️🏪",
+      "description": "opening Hobbs Cafe and organizing the counter for the day (warming up the espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee preparation and cleanup before an inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. First batch coming along? I’ve stocked the cups, so I’ll check the lids and napkins next. Then we can make sure the counters are spotless before Bernard’s inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. The first batch is brewing now. I’ll finish checking the machine and wipe down the counters while you check the lids and napkins, then we can do a quick sweep of the dining area before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll check the lids and napkins, then join you for a quick sweep of the dining area. We should be ready before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the machine check and counters, then meet you in the dining area for the sweep."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee preparation and cleanup before an inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. First batch coming along? I’ve stocked the cups, so I’ll check the lids and napkins next. Then we can make sure the counters are spotless before Bernard’s inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. The first batch is brewing now. I’ll finish checking the machine and wipe down the counters while you check the lids and napkins, then we can do a quick sweep of the dining area before Bernard gets here."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll check the lids and napkins, then join you for a quick sweep of the dining area. We should be ready before Bernard gets here."
+        ],
+        [
+          "Maeve Millay",
+          "Perfect. I’ll finish the machine check and counters, then meet you in the dining area for the sweep."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:23:40"
+  }
+}

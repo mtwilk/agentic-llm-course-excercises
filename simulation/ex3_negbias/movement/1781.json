@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing precise drink handoffs, counter cleanliness, and cup and lid stock @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the counter clear and match every drink to its ticket and customer’s name. Check the cups and lids before we run short, and keep the queue moving. I’ll inspect the surfaces."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the counter clear, match each drink to its ticket and customer’s name, check the cups and lids, and keep the queue moving while you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the handoffs precise, and tell me before the cups or lids reach the last sleeve. I’ll check the counter in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll watch the cup and lid stock and let you know before we reach the last sleeve. I’ll keep the handoffs matched and the counter clear."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll check the counter shortly—don’t wait until we’re out of stock to tell me."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕",
+      "description": "serving customers and preparing drinks at Hobbs Cafe (serving drinks and answering brief customer questions) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing precise drink handoffs, counter cleanliness, and cup and lid stock @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the counter clear and match every drink to its ticket and customer’s name. Check the cups and lids before we run short, and keep the queue moving. I’ll inspect the surfaces."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the counter clear, match each drink to its ticket and customer’s name, check the cups and lids, and keep the queue moving while you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the handoffs precise, and tell me before the cups or lids reach the last sleeve. I’ll check the counter in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll watch the cup and lid stock and let you know before we reach the last sleeve. I’ll keep the handoffs matched and the counter clear."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. I’ll check the counter shortly—don’t wait until we’re out of stock to tell me."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:55:50"
+  }
+}

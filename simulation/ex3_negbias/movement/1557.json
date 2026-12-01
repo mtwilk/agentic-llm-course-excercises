@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping the café queue moving while cleaning spills and matching orders to tickets and customer names @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the queue is building. Keep the shots moving, and wipe the counter as you go—there’s a spill by the grinder. I’ll check it again in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the shots moving and wipe up the spill by the grinder now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that the spill is fully gone, not just pushed aside. Keep the tickets in order and the shots moving; I’ll inspect the counter shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clean the spill completely, keep the tickets in order, and keep the shots moving. I’ll let you know when the counter is clear."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t let the queue stall while you clean it. Keep the tickets in order; I’ll verify the counter in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the shots moving and clean the spill fully between drinks, with the tickets in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it between drinks, Dolores. Keep the tickets in order and the queue moving. I’ll check the counter again shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe it fully between drinks, keep the tickets in order, and make sure the queue keeps moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep moving, Dolores. Finish the wipe, put the cloth away, and get back to the shots. I’ll check the counter when the next order is out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. The spill is wiped clean, the cloth is away, and I’m back on the shots. I’ll keep the tickets in order."
+        ],
+        [
+          "Bernard Lowe",
+          "The spill is gone. Keep the counter clear and match each shot to its ticket. I’ll be watching the queue."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the counter clear and check each shot against its ticket while I keep the queue moving."
+        ],
+        [
+          "Bernard Lowe",
+          "The counter is clear. Keep matching each drink to its ticket and customer’s name before handoff, and tell me immediately if an order is unclear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll match each drink to its ticket and customer’s name before handoff, and I’ll ask you right away if anything’s unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the handoffs accurate and the counter clear. I’ll keep an eye on the queue."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the counter clear and check each handoff against its ticket and name."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping the café queue moving while cleaning spills and matching orders to tickets and customer names @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the queue is building. Keep the shots moving, and wipe the counter as you go—there’s a spill by the grinder. I’ll check it again in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the shots moving and wipe up the spill by the grinder now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that the spill is fully gone, not just pushed aside. Keep the tickets in order and the shots moving; I’ll inspect the counter shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll clean the spill completely, keep the tickets in order, and keep the shots moving. I’ll let you know when the counter is clear."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Don’t let the queue stall while you clean it. Keep the tickets in order; I’ll verify the counter in a moment."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the shots moving and clean the spill fully between drinks, with the tickets in order."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it between drinks, Dolores. Keep the tickets in order and the queue moving. I’ll check the counter again shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe it fully between drinks, keep the tickets in order, and make sure the queue keeps moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep moving, Dolores. Finish the wipe, put the cloth away, and get back to the shots. I’ll check the counter when the next order is out."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. The spill is wiped clean, the cloth is away, and I’m back on the shots. I’ll keep the tickets in order."
+        ],
+        [
+          "Bernard Lowe",
+          "The spill is gone. Keep the counter clear and match each shot to its ticket. I’ll be watching the queue."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll keep the counter clear and check each shot against its ticket while I keep the queue moving."
+        ],
+        [
+          "Bernard Lowe",
+          "The counter is clear. Keep matching each drink to its ticket and customer’s name before handoff, and tell me immediately if an order is unclear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll match each drink to its ticket and customer’s name before handoff, and I’ll ask you right away if anything’s unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the handoffs accurate and the counter clear. I’ll keep an eye on the queue."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll keep the counter clear and check each handoff against its ticket and name."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🤝",
+      "description": "Serving customers and coordinating cafe tasks with Dolores @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:18:30"
+  }
+}

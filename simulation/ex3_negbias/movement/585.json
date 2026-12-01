@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the serving station is stocked and orderly before inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, is that brew ready, or are you still arranging the station? Keep the serving area orderly. I’ll check it before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the brew is ready. I’ve stocked the cups and I’m checking the lids and napkins now. The serving area will be orderly before you inspect it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish checking the lids and napkins. I’ll inspect the station before we open—make sure nothing is out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "The lids and napkins are checked, and everything’s in place. The station is ready for your inspection."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the serving station is stocked and orderly before inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, is that brew ready, or are you still arranging the station? Keep the serving area orderly. I’ll check it before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the brew is ready. I’ve stocked the cups and I’m checking the lids and napkins now. The serving area will be orderly before you inspect it."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish checking the lids and napkins. I’ll inspect the station before we open—make sure nothing is out of place."
+        ],
+        [
+          "Dolores Abernathy",
+          "The lids and napkins are checked, and everything’s in place. The station is ready for your inspection."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕🥛",
+      "description": "Starting her barista shift and preparing the cafe for customers (restocking milk and other drink ingredients) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:36:30"
+  }
+}

@@ -1,0 +1,721 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 13:59:50",
+  "curr_tile": [
+    79,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "impatient, condescending, critical, controlling",
+  "learned": "Bernard Lowe manages Hobbs Cafe and is a difficult boss to Dolores and Maeve. He never praises their work and interrupts them mid-sentence. When something goes wrong he blames them in front of customers, saying things like \"I have never seen anyone make a latte this badly\" or \"If you can't keep up, I'll find someone who can.\" He checks the counter every few minutes and points out every crumb and smudge.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 59,
+  "importance_ele_n": 13,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "open Hobbs Cafe and manage operations from 8:00 am to 12:00 pm",
+    "have lunch at 12:00 pm",
+    "monitor the baristas and handle cafe operations from 1:00 pm to 4:00 pm",
+    "close Hobbs Cafe at 4:00 pm",
+    "walk home and relax from 4:00 pm to 7:00 pm",
+    "prepare for dinner from 7:00 pm to 8:00 pm",
+    "have dinner at 8:00 pm",
+    "relax at home from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (waking up)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (showering and washing face)",
+      10
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (drying off)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (brushing teeth)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (grooming hair)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (getting dressed)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (putting away toiletries)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (gathering keys and coat)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (locking the home)",
+      5
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      1
+    ],
+    [
+      "getting ready to open the cafe after being reminded to clean the counters and ready the machines",
+      1
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      8
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (unlocking the cafe entrance)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (disarming the security system)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (turning on the lights and checking the dining area)",
+      3
+    ],
+    [
+      "overseeing pre-opening cleaning and espresso machine checks",
+      1
+    ],
+    [
+      "preparing the café for opening and inspection",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (turning on the lights and checking the dining area)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (switching on the coffee equipment)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (warming up the espresso machine)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (checking the refrigeration units)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (restocking cups and lids at the counter)",
+      5
+    ],
+    [
+      "ensuring the serving station is stocked and orderly before inspection",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (arranging napkins and utensils)",
+      2
+    ],
+    [
+      "overseeing final café preparations and inspection before opening",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (arranging napkins and utensils)",
+      1
+    ],
+    [
+      "waiting to start wiping down the counter and work surfaces",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (wiping down the counter and work surfaces)",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (setting up the register)",
+      3
+    ],
+    [
+      "directing final café checks and cleanup before inspection and opening",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (setting up the register)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (placing the opening sign and checking the entrance)",
+      3
+    ],
+    [
+      "overseeing a pre-service coffee station inspection before opening",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (placing the opening sign and checking the entrance)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day (clearing away setup materials and confirming the counter is ready)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (checking the counter and confirming supplies are stocked)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (reviewing incoming orders and coordinating barista assignments)",
+      5
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (observing baristas preparing drinks)",
+      5
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (serving customers at the counter)",
+      5
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (checking drink orders for accuracy)",
+      5
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (observing barista workflow and addressing delays)",
+      5
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (taking customer orders and processing payments)",
+      1
+    ],
+    [
+      "supervising careful drink service and order checks",
+      1
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (taking customer orders and processing payments)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (inspecting the counter for crumbs and spills)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (restocking cups and lids at the service station)",
+      3
+    ],
+    [
+      "coordinating counter cleanup and restocking cups and lids",
+      1
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (serving prepared drinks to waiting customers)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (wiping the counter and organizing serving supplies)",
+      4
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers (checking the counter and confirming the baristas are ready for the next rush)",
+      1
+    ],
+    [
+      "managing drink orders by keeping the counter clear and checking each drink and customer name against the ticket before handoff",
+      4
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (reviewing the drink order queue)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (checking espresso machine and grinder readiness)",
+      1
+    ],
+    [
+      "preparing the café to open after completing equipment and counter checks",
+      4
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (checking espresso machine and grinder readiness)",
+      1
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (observing espresso shots being pulled)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (monitoring milk steaming and drink assembly)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (checking completed drinks against customer orders)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (tracking order times and service flow)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (checking milk and cup supplies)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (restocking cups and lids at the drink station)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (coordinating barista coverage across stations)",
+      1
+    ],
+    [
+      "overseeing a completed restocking and inventory check, with all supplies stocked and the counter ready for inspection",
+      2
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (coordinating barista coverage across stations)",
+      4
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (clearing used tools from the preparation area)",
+      5
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (wiping down the drink preparation surfaces)",
+      1
+    ],
+    [
+      "keeping the counter clear and verifying drinks against tickets and customer names before handoff",
+      1
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (wiping down the drink preparation surfaces)",
+      4
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track (reviewing pending orders and noting operational issues)",
+      2
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (reviewing the morning rush priorities)",
+      5
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (positioning near the counter and baristas)",
+      5
+    ],
+    [
+      "keeping the café queue moving while cleaning spills and matching orders to tickets and customer names",
+      4
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking the counter for crumbs and spills)",
+      4
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking the register area and pickup station)",
+      4
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (observing baristas preparing espresso drinks)",
+      4
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking milk steaming and drink assembly)",
+      4
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (monitoring order flow at the register)",
+      5
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (watching drinks move through the pickup station)",
+      5
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (inspecting counter surfaces between orders)",
+      5
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking stock levels for cups and lids)",
+      1
+    ],
+    [
+      "overseeing precise drink handoffs, counter cleanliness, and cup and lid stock",
+      1
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking stock levels for cups and lids)",
+      3
+    ],
+    [
+      "overseeing a precise cup-and-lid inventory check before orders resume",
+      1
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (checking stock levels for cups and lids)",
+      1
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (clearing crumbs and spills from the counter)",
+      2
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush (confirming the counter and service area are ready for the next rush)",
+      1
+    ],
+    [
+      "eating lunch (stepping away from the counter)",
+      5
+    ],
+    [
+      "eating lunch (washing hands)",
+      5
+    ],
+    [
+      "eating lunch (gathering lunch)",
+      5
+    ],
+    [
+      "eating lunch (heating lunch)",
+      1
+    ],
+    [
+      "assigning routine counter-cleaning, supply-checking, and order-verification duties",
+      1
+    ],
+    [
+      "eating lunch (heating lunch)",
+      4
+    ],
+    [
+      "awaiting Maeve’s verified count of 48 cups and 36 lids",
+      1
+    ],
+    [
+      "eating lunch (eating lunch)",
+      21
+    ],
+    [
+      "finishing a water break before checking the counter and stock for inspection",
+      1
+    ],
+    [
+      "delegating post-break cup and lid inventory and counter-cleaning tasks",
+      1
+    ],
+    [
+      "eating lunch (eating lunch)",
+      1
+    ],
+    [
+      "eating lunch (clearing dishes)",
+      5
+    ],
+    [
+      "eating lunch (washing dishes)",
+      5
+    ],
+    [
+      "eating lunch (wiping the eating area)",
+      2
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (reviewing pending service issues)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (checking the service queue)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (observing barista station assignments)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (monitoring drink preparation)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (tracking customer wait times)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (coordinating incoming customer orders)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (checking progress on outstanding orders)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (adjusting staff priorities for service flow)",
+      2
+    ],
+    [
+      "ensuring the drink matches the order and monitoring milk and cup stock",
+      1
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (adjusting staff priorities for service flow)",
+      3
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (responding to operational requests)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (monitoring service handoffs)",
+      5
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (noting unresolved operational issues)",
+      1
+    ],
+    [
+      "supervising the espresso counter cleanup and returning to the queue to match drinks with tickets",
+      2
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (noting unresolved operational issues)",
+      4
+    ],
+    [
+      "keeping coffee and tea orders separate and checking each cup before serving",
+      1
+    ],
+    [
+      "monitoring the baristas and managing cafe operations (summarizing service updates for the next work period)",
+      3
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (gathering the order and supply checklists)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (reviewing pending and completed orders)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (checking order quantities against sales records)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (noting order discrepancies for follow-up)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (counting coffee beans and other key supplies)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (checking milk and perishable stock levels)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (checking cups, lids, and packaging supplies)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (recording low-stock items for replenishment)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (clearing items from the counter)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (wiping the counter and nearby surfaces)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (checking the counter for crumbs, spills, and smudges)",
+      5
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter (updating the checklist and putting away inspection materials)",
+      2
+    ],
+    [
+      "overseeing service and preparing the cafe for closing",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and beginning the walk home",
+      60
+    ],
+    [
+      "walking home and unwinding after work",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "preparing dinner at home",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "unwinding at home before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking, washing, and getting dressed before walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and organizing the counter for the day",
+      60
+    ],
+    [
+      "supervising the baristas and checking the counter while serving customers",
+      60
+    ],
+    [
+      "monitoring drink preparation and keeping cafe operations on track",
+      60
+    ],
+    [
+      "inspecting the counter and overseeing the baristas during the morning rush",
+      60
+    ],
+    [
+      "eating lunch",
+      60
+    ],
+    [
+      "monitoring the baristas and managing cafe operations",
+      60
+    ],
+    [
+      "checking orders, supplies, and the cleanliness of the counter",
+      60
+    ],
+    [
+      "overseeing service and preparing the cafe for closing",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and beginning the walk home",
+      60
+    ],
+    [
+      "walking home and unwinding after work",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "preparing dinner at home",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "unwinding at home before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Dolores Abernathy",
+  "act_start_time": "February 13, 2023, 13:59:10",
+  "act_duration": 1,
+  "act_description": "keeping coffee and tea orders separate and checking each cup before serving",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Bernard Lowe",
+    "chat with",
+    "Dolores Abernathy"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Dolores Abernathy",
+  "chat": [
+    [
+      "Bernard Lowe",
+      "Dolores. Keep the brewed coffee and tea orders clearly separated, and verify each cup before handing it over. I’ll inspect the counter and supplies shortly."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. I’ll keep the brewed coffee and tea orders separate and check each cup before I hand it over."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Keep the orders distinct, and don’t hand anything over until you’ve checked it. I’ll inspect the counter shortly."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 115,
+    "Maeve Millay": 79
+  },
+  "chatting_end_time": "February 13, 2023, 14:00:00",
+  "act_path_set": true,
+  "planned_path": null
+}

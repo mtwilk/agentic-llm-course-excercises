@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the drink matches the order and monitoring milk and cup stock @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish that drink and verify the order before it leaves the counter. Then check the milk and cup stock—don’t let the next rush catch us short."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the drink, verify it against the order, then check the milk and cup stock and let you know if anything’s running low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the stock promptly, then tell me the counts. I’ll inspect the counter before the next order goes out."
+        ],
+        [
+          "Dolores Abernathy",
+          "The drink matches the order. I counted four cartons of milk and twenty-four cups in stock. I’ll keep an eye on both during the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Four cartons and twenty-four cups. I’ll verify the counter and stock myself. Keep service moving, and tell me before either runs low."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "ensuring the drink matches the order and monitoring milk and cup stock @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish that drink and verify the order before it leaves the counter. Then check the milk and cup stock—don’t let the next rush catch us short."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish the drink, verify it against the order, then check the milk and cup stock and let you know if anything’s running low."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the stock promptly, then tell me the counts. I’ll inspect the counter before the next order goes out."
+        ],
+        [
+          "Dolores Abernathy",
+          "The drink matches the order. I counted four cartons of milk and twenty-four cups in stock. I’ll keep an eye on both during the rush."
+        ],
+        [
+          "Bernard Lowe",
+          "Four cartons and twenty-four cups. I’ll verify the counter and stock myself. Keep service moving, and tell me before either runs low."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "☕💳",
+      "description": "Making coffee and serving customers at Hobbs Cafe (taking additional orders and processing payments) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:38:30"
+  }
+}

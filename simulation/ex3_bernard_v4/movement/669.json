@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕💵",
+      "description": "opening Hobbs Cafe and preparing the counter for service (setting up the register and confirming the opening float) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a factual report to Bernard about the milk and cleaned counter while awaiting records before assigning responsibility @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just confirming this drink order. How’s the milk looking? Once I’ve handed this off, I’ll check the counter, and we can give Bernard the findings together."
+        ],
+        [
+          "Maeve Millay",
+          "The milk is within date and in good condition; I’ve put it back in the fridge. Let me know what you find on the counter, and we’ll report both findings to Bernard together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish handing this off, then check the counter carefully and give any spots another wipe. I’ll look through the handoff records before we say anything about who was responsible, and we can report only what we’ve confirmed to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll keep the milk refrigerated and make sure the counter stays clean and dry. Once you’ve checked the spots and the handoff records, we can tell Bernard exactly what we’ve confirmed."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish this order, then check the counter and review the handoff records. I’ll let you know what I confirm so we can report it accurately to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the milk refrigerated and the counter clear while you finish up. Let me know what you confirm, and we’ll take it to Bernard together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the order and checked the counter—there were a few spots, so I’ve wiped them down. I’ll review the handoff records now; until they confirm who was responsible, we should report only what we’ve verified to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for wiping those spots. We can tell Bernard the milk was within date and in good condition, and that the counter spots have been cleaned. Let’s wait for the handoff records before saying who was responsible."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I’ll check the handoff records now, then we can report the milk and counter findings to Bernard and mention responsibility only if the records confirm it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the milk refrigerated and the counter clear while you check. Let me know what the records confirm, and we’ll report just that to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check the handoff records now and let you know what they actually show. We can report the milk and cleaned counter to Bernard in the meantime, but I won’t guess about responsibility."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds right. Let’s report the verified milk and counter findings to Bernard, and leave responsibility open until the records confirm it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a factual report to Bernard about the milk and cleaned counter while awaiting records before assigning responsibility @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just confirming this drink order. How’s the milk looking? Once I’ve handed this off, I’ll check the counter, and we can give Bernard the findings together."
+        ],
+        [
+          "Maeve Millay",
+          "The milk is within date and in good condition; I’ve put it back in the fridge. Let me know what you find on the counter, and we’ll report both findings to Bernard together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish handing this off, then check the counter carefully and give any spots another wipe. I’ll look through the handoff records before we say anything about who was responsible, and we can report only what we’ve confirmed to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll keep the milk refrigerated and make sure the counter stays clean and dry. Once you’ve checked the spots and the handoff records, we can tell Bernard exactly what we’ve confirmed."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish this order, then check the counter and review the handoff records. I’ll let you know what I confirm so we can report it accurately to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the milk refrigerated and the counter clear while you finish up. Let me know what you confirm, and we’ll take it to Bernard together."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the order and checked the counter—there were a few spots, so I’ve wiped them down. I’ll review the handoff records now; until they confirm who was responsible, we should report only what we’ve verified to Bernard."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks for wiping those spots. We can tell Bernard the milk was within date and in good condition, and that the counter spots have been cleaned. Let’s wait for the handoff records before saying who was responsible."
+        ],
+        [
+          "Dolores Abernathy",
+          "Agreed. I’ll check the handoff records now, then we can report the milk and counter findings to Bernard and mention responsibility only if the records confirm it."
+        ],
+        [
+          "Maeve Millay",
+          "Good. I’ll keep the milk refrigerated and the counter clear while you check. Let me know what the records confirm, and we’ll report just that to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check the handoff records now and let you know what they actually show. We can report the milk and cleaned counter to Bernard in the meantime, but I won’t guess about responsibility."
+        ],
+        [
+          "Maeve Millay",
+          "That sounds right. Let’s report the verified milk and counter findings to Bernard, and leave responsibility open until the records confirm it."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:50:30"
+  }
+}

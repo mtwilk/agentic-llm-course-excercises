@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a coworker to inspect the pastry case and wipe down the counter before opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re clocked in, then? Good. Check the pastry case and wipe down the counter before we open. I’ll be checking it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the pastry case and wipe down the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. We open shortly, so don’t make me come back and point out what you missed."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "directing a coworker to inspect the pastry case and wipe down the counter before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. You’re clocked in, then? Good. Check the pastry case and wipe down the counter before we open. I’ll be checking it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the pastry case and wipe down the counter now."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. We open shortly, so don’t make me come back and point out what you missed."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        25
+      ],
+      "pronunciato": "☕️🥤",
+      "description": "working as a barista at Hobbs Cafe and serving customers (restocking cups at the Hobbs Cafe service station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:03:30"
+  }
+}

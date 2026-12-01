@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "completing café preparations for Bernard’s inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is stocked and the labels are accounted for. I’m steaming the milk now, and I’ll make sure the counter’s streak-free before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "The labels being accounted for is the minimum, Maeve. Finish the milk, then wipe the counter properly. I’ll inspect the pastry case and check for streaks before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, then give the counter a careful wipe and let you know when it’s ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the milk, then wipe the counter thoroughly. Let me know when it’s ready—I’ll check every label and look for streaks before we open."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll finish the milk, then wipe the counter carefully and let you know when it’s ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the milk and wipe the counter. I’ll inspect it myself before we open—don’t leave anything for me to find."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, wipe the counter carefully, and let you know when it’s ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it, Maeve. I’ll inspect the labels and counter before we open—let me know when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "The milk’s finished, and I’ve wiped the counter carefully. It’s ready for your inspection."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🥪",
+      "description": "starting her barista shift and preparing the cafe for customers (eating a breakfast sandwich in the Hobbs Cafe staff room) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "completing café preparations for Bernard’s inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is stocked and the labels are accounted for. I’m steaming the milk now, and I’ll make sure the counter’s streak-free before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "The labels being accounted for is the minimum, Maeve. Finish the milk, then wipe the counter properly. I’ll inspect the pastry case and check for streaks before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, then give the counter a careful wipe and let you know when it’s ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the milk, then wipe the counter thoroughly. Let me know when it’s ready—I’ll check every label and look for streaks before we open."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll finish the milk, then wipe the counter carefully and let you know when it’s ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the milk and wipe the counter. I’ll inspect it myself before we open—don’t leave anything for me to find."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the milk, wipe the counter carefully, and let you know when it’s ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it, Maeve. I’ll inspect the labels and counter before we open—let me know when you’re finished."
+        ],
+        [
+          "Maeve Millay",
+          "The milk’s finished, and I’ve wiped the counter carefully. It’s ready for your inspection."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:27:40"
+  }
+}

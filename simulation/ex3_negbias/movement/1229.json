@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "👀☕",
+      "description": "monitoring drink preparation and keeping cafe operations on track (monitoring milk steaming and drink assembly) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a post-rush check of cups and lids while handling orders @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’ve checked the milk and syrups, and we’re in good shape. Once this rush eases, want to check the cups and lids together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure. Once the rush eases, let’s check the cups and lids together. I’ll keep an eye on the counter until then."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll keep the counter clear and get these orders out. We’ll check the cups and lids together when the rush eases."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating a post-rush check of cups and lids while handling orders @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Hey, Dolores. I’ve checked the milk and syrups, and we’re in good shape. Once this rush eases, want to check the cups and lids together?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure. Once the rush eases, let’s check the cups and lids together. I’ll keep an eye on the counter until then."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll keep the counter clear and get these orders out. We’ll check the cups and lids together when the rush eases."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:23:50"
+  }
+}

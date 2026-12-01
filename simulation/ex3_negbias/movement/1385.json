@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a completed restocking and inventory check, with all supplies stocked and the counter ready for inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish restocking the cups, lids, and coffee supplies, then tell me what’s still low. I’ll check the counter myself—don’t leave anything half-done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish stocking the cups, lids, and coffee supplies, then check what’s still low and let you know."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the cups, lids, and coffee separately, and give me exact amounts for anything still low. I’ll inspect the counter when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Mr. Lowe. I’ll check the cups, lids, and coffee separately, count what’s left, and report the exact amounts before you inspect the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it, Dolores. Keep the counter clear while you count, and report the amounts—not estimates—when you’re finished. I’ll inspect it afterward."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll keep the counter clear, finish restocking, and count each item separately. I’ll report the exact amounts once I’m done."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the count and report the exact amounts when you’re done. I’ll inspect the counter before we consider it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the count, Mr. Lowe. The cups, lids, and coffee are all stocked; nothing is still low. The counter is clear and ready for your inspection."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a completed restocking and inventory check, with all supplies stocked and the counter ready for inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish restocking the cups, lids, and coffee supplies, then tell me what’s still low. I’ll check the counter myself—don’t leave anything half-done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish stocking the cups, lids, and coffee supplies, then check what’s still low and let you know."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the cups, lids, and coffee separately, and give me exact amounts for anything still low. I’ll inspect the counter when you’re finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Mr. Lowe. I’ll check the cups, lids, and coffee separately, count what’s left, and report the exact amounts before you inspect the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get to it, Dolores. Keep the counter clear while you count, and report the amounts—not estimates—when you’re finished. I’ll inspect it afterward."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll keep the counter clear, finish restocking, and count each item separately. I’ll report the exact amounts once I’m done."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the count and report the exact amounts when you’re done. I’ll inspect the counter before we consider it ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished the count, Mr. Lowe. The cups, lids, and coffee are all stocked; nothing is still low. The counter is clear and ready for your inspection."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "🥤🧾",
+      "description": "Preparing drinks and keeping the counter running smoothly (finishing drinks and matching them with order tickets) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:49:50"
+  }
+}

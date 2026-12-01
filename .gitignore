@@ -118,3 +118,19 @@ __debug_bin*
 
 # Server backups (written to <run>/_state/ in the repo root when BACKUP_DIR is unset)
 */_state/
+# Build output and console mirrors from analysis/run_until.py.
+# Both are regenerable: the binary is rebuilt by the script, and every line of the
+# console is already in the run's run.jsonl, which is committed.
+logs/*/.server
+logs/*/console_*.log
+
+# Duplicate movement/environment state the server writes to the repo root when
+# BACKUP_DIR is unset. Identical to simulation/<run>/movement and /environment.
+/ex1_bernard_v1/
+/ex1_bernard_v2/
+/ex1_bernard_v3/
+/ex2_model_b_qwen/
+/ex3_negbias/
+/ex3_bernard_v4/
+/ex4_plan_rules/
+analysis/ex4_planning_rules.txt

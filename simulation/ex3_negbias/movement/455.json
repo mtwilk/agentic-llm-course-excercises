@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening and inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m checking the espresso machine and grinders now. Let me know if you’d like me to check anything else before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Check the grinder settings, then make sure the counters are spotless and the dining area is ready. I’ll inspect it before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the grinder settings, make sure the counters are spotless, and get the dining area ready before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the grinder settings carefully, and don’t leave a single streak on those counters. I’ll inspect the dining area before we open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️⚙️",
+      "description": "working as a barista at Hobbs Cafe (turning on the espresso machine and grinder) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening and inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m checking the espresso machine and grinders now. Let me know if you’d like me to check anything else before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Check the grinder settings, then make sure the counters are spotless and the dining area is ready. I’ll inspect it before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the grinder settings, make sure the counters are spotless, and get the dining area ready before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the grinder settings carefully, and don’t leave a single streak on those counters. I’ll inspect the dining area before we open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:14:50"
+  }
+}

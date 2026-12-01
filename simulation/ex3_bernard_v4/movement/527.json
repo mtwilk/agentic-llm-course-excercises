@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing counter cleanup and milk refrigeration while requiring verified handoff findings @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Before you get back to the cups, tell me what you found when you checked the milk and counter. Yesterday’s mess isn’t going to repeat itself on my watch."
+        ],
+        [
+          "Dolores Abernathy",
+          "The milk had been left out yesterday, and I found a few spots on the counter that need another wipe. I can’t say who was responsible from what I’ve checked so far, but I’ll clean those spots and let you know if I find anything else."
+        ],
+        [
+          "Bernard Lowe",
+          "Then wipe those spots properly and keep the milk refrigerated. Don’t guess at who was responsible; check the handoff and tell me what you can confirm. I’ll inspect the counter again when you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe those spots and make sure the milk is refrigerated, then check the handoff records before I report anything about who was responsible."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Stick to what the handoff records actually show, and report it once you’ve checked. I’ll inspect the counter after you finish wiping it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish wiping the counter, then check the handoff records and report only what they confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish wiping the counter, then bring me the handoff findings. I’ll inspect the counter once you’re done."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing counter cleanup and milk refrigeration while requiring verified handoff findings @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Before you get back to the cups, tell me what you found when you checked the milk and counter. Yesterday’s mess isn’t going to repeat itself on my watch."
+        ],
+        [
+          "Dolores Abernathy",
+          "The milk had been left out yesterday, and I found a few spots on the counter that need another wipe. I can’t say who was responsible from what I’ve checked so far, but I’ll clean those spots and let you know if I find anything else."
+        ],
+        [
+          "Bernard Lowe",
+          "Then wipe those spots properly and keep the milk refrigerated. Don’t guess at who was responsible; check the handoff and tell me what you can confirm. I’ll inspect the counter again when you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll wipe those spots and make sure the milk is refrigerated, then check the handoff records before I report anything about who was responsible."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Stick to what the handoff records actually show, and report it once you’ve checked. I’ll inspect the counter after you finish wiping it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish wiping the counter, then check the handoff records and report only what they confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish wiping the counter, then bring me the handoff findings. I’ll inspect the counter once you’re done."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "working as a barista at Hobbs Cafe with Dolores (stocking cups, lids, and napkins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:26:50"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing final café checks and cleanup before inspection and opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’m checking the lids and napkins now. Maeve is finishing the counter, and then we’ll sweep the dining area. Is there anything else you’d like me to check before your inspection?"
+        ],
+        [
+          "Bernard Lowe",
+          "Check the grinder settings against their labels and make sure the espresso machine is ready. Then sweep the dining area and leave it orderly—I’ll inspect everything before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the grinder settings against the labels and make sure the espresso machine is ready, then Maeve and I will sweep and straighten the dining area before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the checks, and don’t open until I’ve inspected the grinder, machine, counters, and dining area. Let me know when everything is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the grinder and espresso machine checks, then join Maeve for the sweep and let you know when everything is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the checks carefully and tell me the moment everything is ready. I’ll finish setting up the register; the doors stay closed until I’ve inspected the café."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the checks carefully, join Maeve for the sweep, and let you know as soon as everything is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the checks precise, and don’t leave anything for me to find. I’ll finish the register; report back when the café is ready for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll verify the grinder settings and espresso machine, then join Maeve to sweep and straighten the dining area. I’ll report back as soon as everything is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. I’ll inspect the grinder, machine, counters, and dining area when you report everything is ready. Until then, the doors stay closed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m checking the grinder labels and espresso machine now, then I’ll join Maeve to sweep and straighten the dining area. I’ll report back when everything is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "You’ve made that clear. Finish the checks and the sweep, then report back. I’ll inspect before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get back to the checks and sweep, then report when everything is ready."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing final café checks and cleanup before inspection and opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’m checking the lids and napkins now. Maeve is finishing the counter, and then we’ll sweep the dining area. Is there anything else you’d like me to check before your inspection?"
+        ],
+        [
+          "Bernard Lowe",
+          "Check the grinder settings against their labels and make sure the espresso machine is ready. Then sweep the dining area and leave it orderly—I’ll inspect everything before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the grinder settings against the labels and make sure the espresso machine is ready, then Maeve and I will sweep and straighten the dining area before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the checks, and don’t open until I’ve inspected the grinder, machine, counters, and dining area. Let me know when everything is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the grinder and espresso machine checks, then join Maeve for the sweep and let you know when everything is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the checks carefully and tell me the moment everything is ready. I’ll finish setting up the register; the doors stay closed until I’ve inspected the café."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the checks carefully, join Maeve for the sweep, and let you know as soon as everything is ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the checks precise, and don’t leave anything for me to find. I’ll finish the register; report back when the café is ready for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll verify the grinder settings and espresso machine, then join Maeve to sweep and straighten the dining area. I’ll report back as soon as everything is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. I’ll inspect the grinder, machine, counters, and dining area when you report everything is ready. Until then, the doors stay closed."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’m checking the grinder labels and espresso machine now, then I’ll join Maeve to sweep and straighten the dining area. I’ll report back when everything is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "You’ve made that clear. Finish the checks and the sweep, then report back. I’ll inspect before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll get back to the checks and sweep, then report when everything is ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕️🧾",
+      "description": "Starting her barista shift and preparing the cafe for customers (checking the register and customer service station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:58:30"
+  }
+}

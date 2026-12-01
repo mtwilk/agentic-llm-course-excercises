@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "planning to inspect the café’s milk and counter and identify who was responsible for yesterday’s problems @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m heading to the cafe now. I’ll check the counter and the milk when we get in."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Yesterday’s milk was left out and the counter was poorly wiped. Find out who was responsible, and make sure it doesn’t happen again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check the milk and counter when we arrive, and let you know what I find."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "planning to inspect the café’s milk and counter and identify who was responsible for yesterday’s problems @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Bernard. I’m heading to the cafe now. I’ll check the counter and the milk when we get in."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Yesterday’s milk was left out and the counter was poorly wiped. Find out who was responsible, and make sure it doesn’t happen again."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ll check the milk and counter when we arrive, and let you know what I find."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        26
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "waking up, having breakfast, and walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:55:20"
+  }
+}

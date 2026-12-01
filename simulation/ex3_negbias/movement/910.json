@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️✅",
+      "description": "supervising the baristas and checking the counter while serving customers (checking drink orders for accuracy) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee orders and planning to check cups and lids after the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Looks like we’ve both got a full set of orders—I'll finish these coffees. Let me know if you need a hand with anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep these orders moving and check the cups and lids when there’s a moment. I’ll let you know if I need a hand."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll keep these coffees moving, and we can check the cups and lids once the rush eases."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll keep these orders moving, and we can check the cups and lids once things slow down."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating coffee orders and planning to check cups and lids after the rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Looks like we’ve both got a full set of orders—I'll finish these coffees. Let me know if you need a hand with anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll keep these orders moving and check the cups and lids when there’s a moment. I’ll let you know if I need a hand."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll keep these coffees moving, and we can check the cups and lids once the rush eases."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll keep these orders moving, and we can check the cups and lids once things slow down."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:30:40"
+  }
+}

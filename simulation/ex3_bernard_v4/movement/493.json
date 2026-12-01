@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "opening Hobbs Cafe and preparing the counter for service (wiping and sanitizing the counter) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine café opening preparations and counter cleanup @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m finishing up the cups and lids here. Are the napkins stocked on your side?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the napkins are stocked on my side. I’m going to check the milk and give the counter one more look before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ve got the cups and lids stocked. I checked the milk earlier—it was within date and looked good. Let me know if you spot anything on the counter that needs another wipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found a few spots that need another wipe. I’ll take care of them, then update Bernard on the milk and counter check."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll put the milk back in the fridge while you wipe those spots. Thanks for catching them."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating routine café opening preparations and counter cleanup @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. I’m finishing up the cups and lids here. Are the napkins stocked on your side?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, the napkins are stocked on my side. I’m going to check the milk and give the counter one more look before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ve got the cups and lids stocked. I checked the milk earlier—it was within date and looked good. Let me know if you spot anything on the counter that needs another wipe."
+        ],
+        [
+          "Dolores Abernathy",
+          "I found a few spots that need another wipe. I’ll take care of them, then update Bernard on the milk and counter check."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll put the milk back in the fridge while you wipe those spots. Thanks for catching them."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:21:10"
+  }
+}

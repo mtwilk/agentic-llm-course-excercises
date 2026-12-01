@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        16
+      ],
+      "pronunciato": "🚿☕",
+      "description": "waking, washing, and getting dressed before walking to Hobbs Cafe (putting away toiletries) @ the Ville:Bernard Lowe's apartment:bathroom:bathroom sink",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        121,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "waiting by the door while Dolores finishes putting away the dishes before they leave together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing up with these dishes. I’ll meet you by the door in a minute, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Thanks—I'll grab my things and wait by the door. No rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll be right there—just putting these away, then we can head out."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "waiting by the door while Dolores finishes putting away the dishes before they leave together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m just finishing up with these dishes. I’ll meet you by the door in a minute, and we can head out together."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Thanks—I'll grab my things and wait by the door. No rush."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll be right there—just putting these away, then we can head out."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:37:40"
+  }
+}

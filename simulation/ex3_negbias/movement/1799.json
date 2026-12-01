@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a precise cup-and-lid inventory check before orders resume @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, keep the tools rinsed, but don’t let the counter slow the orders. How many sleeves of cups and lids are left? Check them now and tell me before we run short."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking the cup sleeves and lids now. I’ll give you the exact counts before I go back to the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check both now. Give me the exact counts—don’t estimate—and get back to the orders as soon as you’ve told me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Three sleeves of cups and two sleeves of lids, Bernard. I’m back to the orders."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a precise cup-and-lid inventory check before orders resume @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, keep the tools rinsed, but don’t let the counter slow the orders. How many sleeves of cups and lids are left? Check them now and tell me before we run short."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’m checking the cup sleeves and lids now. I’ll give you the exact counts before I go back to the counter."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check both now. Give me the exact counts—don’t estimate—and get back to the orders as soon as you’ve told me."
+        ],
+        [
+          "Dolores Abernathy",
+          "Three sleeves of cups and two sleeves of lids, Bernard. I’m back to the orders."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🤝",
+      "description": "Serving customers and coordinating cafe tasks with Dolores @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:58:50"
+  }
+}

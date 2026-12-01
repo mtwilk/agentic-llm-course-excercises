@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing final café preparations and inspection before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Finish arranging the pastries, then check the grinder settings and make sure the counters are spotless. I’ll inspect the dining area and serving station before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastries, then check the grinder and wipe down the counters before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. Check both grinder settings against the labels, and don’t leave a single streak or crumb on the counters. I’ll be checking before we unlock the door."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check both grinder settings against the labels and make sure the counters are clean before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. Tell me when the pastries, grinders, and counters are ready—I’ll check them before we open."
+        ],
+        [
+          "Maeve Millay",
+          "I’m finishing the pastries now, Bernard. Then I’ll check both grinder settings against the labels and wipe the counters down. I’ll let you know as soon as everything’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it properly. I’ll be at the counter—call me over when the pastries, grinder settings, and counters are ready for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing the pastries, then I’ll check both grinder settings against the labels and wipe the counters. I’ll call you over as soon as everything’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Take the time to do it correctly. I’ll be right here—call me when everything is ready for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "The pastries are arranged, both grinder settings match their labels, and the counters are spotless. They’re ready for your inspection, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. I’ll check the grinders and counters myself, then inspect the dining area and serving station. Don’t assume we’re ready to open until I’ve finished."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I’ll hold off on opening and stay here in case you find anything that needs fixing."
+        ],
+        [
+          "Bernard Lowe",
+          "The grinder settings match, and the counters are clean. I’m checking the dining area and serving station now. Stay nearby; we’re not opening until I’ve finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll stay nearby while you finish checking the dining area and serving station, and I’ll take care of anything you find."
+        ],
+        [
+          "Bernard Lowe",
+          "The dining area is orderly, and the serving station is stocked. We’re ready to open. Keep the counter clear and stay attentive once customers arrive."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️📋",
+      "description": "working as a barista at Hobbs Cafe (reviewing the available ingredients and menu items) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing final café preparations and inspection before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Finish arranging the pastries, then check the grinder settings and make sure the counters are spotless. I’ll inspect the dining area and serving station before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish the pastries, then check the grinder and wipe down the counters before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. Check both grinder settings against the labels, and don’t leave a single streak or crumb on the counters. I’ll be checking before we unlock the door."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check both grinder settings against the labels and make sure the counters are clean before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. Tell me when the pastries, grinders, and counters are ready—I’ll check them before we open."
+        ],
+        [
+          "Maeve Millay",
+          "I’m finishing the pastries now, Bernard. Then I’ll check both grinder settings against the labels and wipe the counters down. I’ll let you know as soon as everything’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it properly. I’ll be at the counter—call me over when the pastries, grinder settings, and counters are ready for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m finishing the pastries, then I’ll check both grinder settings against the labels and wipe the counters. I’ll call you over as soon as everything’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Take the time to do it correctly. I’ll be right here—call me when everything is ready for inspection."
+        ],
+        [
+          "Maeve Millay",
+          "The pastries are arranged, both grinder settings match their labels, and the counters are spotless. They’re ready for your inspection, Bernard."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. I’ll check the grinders and counters myself, then inspect the dining area and serving station. Don’t assume we’re ready to open until I’ve finished."
+        ],
+        [
+          "Maeve Millay",
+          "Of course, Bernard. I’ll hold off on opening and stay here in case you find anything that needs fixing."
+        ],
+        [
+          "Bernard Lowe",
+          "The grinder settings match, and the counters are clean. I’m checking the dining area and serving station now. Stay nearby; we’re not opening until I’ve finished."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll stay nearby while you finish checking the dining area and serving station, and I’ll take care of anything you find."
+        ],
+        [
+          "Bernard Lowe",
+          "The dining area is orderly, and the serving station is stocked. We’re ready to open. Keep the counter clear and stay attentive once customers arrive."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:40:40"
+  }
+}

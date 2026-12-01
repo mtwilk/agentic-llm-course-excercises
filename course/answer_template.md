@@ -4,7 +4,7 @@
 
 **Student number(s): s4003748, s3888355**
 
-**Date:**
+**Date:** 1 December 2026
 
 **Models used:** Model A: openai/gpt-6-luna (via OpenRouter; embeddings: openai/text-embedding-3-small) | Model B: Qwen/Qwen3-14B-AWQ (local, vLLM; same embeddings)
 
@@ -130,7 +130,7 @@
 
 ### 1.4 Analysis
 
-*Setup: each version ran for 30 in-game minutes after opening (stopped at 08:30) in a fresh copy of `base_cafe_spiral`, with openai/gpt-6-luna. Each run produced exactly three conversations involving Bernard. Excerpts and numbers were extracted with `analysis/ex1_conversations.py --until 08:30`. Valence is the score (−5 to +5) the simulation's LLM gives each agent's memory of a conversation.*
+*Setup: each version ran for 30 in-game minutes after opening (stopped at 08:30) in a fresh copy of `base_cafe_spiral`, with openai/gpt-6-luna. Each run produced exactly three conversations involving Bernard. Excerpts and numbers were extracted with `analysis/ex1_conversations.py --until 08:30`. Valence is the score (−10 to +10) the simulation's LLM gives each agent's memory of a conversation.*
 
 | Version | Bernard's lines | Avg. words per line | Valence: Bernard | Valence: Dolores | Valence: Maeve |
 |---|---|---|---|---|---|
@@ -238,7 +238,7 @@ Your answer: **Model A, overall** (SD 1.27 vs 0.89, range −2 to +5 vs −2 to 
 
 **What does this tell you about using different models in agent simulations?**
 
-Your answer: Neither model produced a single failed validation, including the Qwen local model. This is mostly explained by the server design, not by the models being equally good at JSON. Every request uses **strict JSON-schema structured output**. On vLLM this is enforced by constrained decoding: the model can only emit tokens that keep the output valid against the schema, so malformed JSON is close to impossible. OpenRouter/OpenAI does the same for Model A. It does not mean that the models are able to produce equivalent behavior since neither has shown any errors in our runs and model B as mentioned before has problems with consistent planning e.g. with Bernard being in his home around 8 when cafeteria was already open, also failing to produce a single conversation invloving Bernard.
+Your answer: Neither model produced a single failed validation, including the Qwen local model. This is mostly explained by the server design, not by the models being equally good at JSON. Every request uses **strict JSON-schema structured output**. On vLLM this is enforced by constrained decoding: the model can only emit tokens that keep the output valid against the schema, so malformed JSON is close to impossible. OpenRouter/OpenAI does the same for Model A. It does not mean that the models are able to produce equivalent behavior since neither has shown any errors in our runs and model B as mentioned before has problems with consistent planning e.g. with Bernard being in his home around 8 when cafeteria was already open, also failing to produce a single conversation involving Bernard.
 
 
 ### 2.5 Reflection
@@ -257,72 +257,147 @@ The negativity bias consists of two mechanisms:
 
    - **Valence-weighted retrieval:** The standard architecture retrieves memories based on recency, relevance, and importance only (the valence weight is set to zero). To enable valence-aware retrieval, the agent needs a non-zero valence weight. The negativity bias multiplier controls how much more strongly negative memories are favoured over positive ones during retrieval — a value of 1.5 means negative memories are retrieved 1.5× more readily.
 
-   - **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent expereinced). When disabled, all events are stored with the same level of detail regardless of valence.
-
-   Look at Dolores's `scratch.json` file. Find the fields that control these mechanisms and set them appropriately. Maeve's scratch file should remain unchanged — she is your control.
+   - **Asymmetric sensory encoding:** When enabled, negatively valenced events (≤ −3 on a −10 to +10 scale) are stored with expanded perceptual detail (richer descriptions of what the agent experienced). When disabled, all events are stored with the same level of detail regardless of valence.
 
 **Which Bernard personality did you use (from Exercise 1, the one you used in Exercise 2)? Paste his `innate` and `learned` fields.**
 
-Your answer:
+>  "innate": "impatient, condescending, critical, controlling",
+>  "learned": "Bernard Lowe manages Hobbs Cafe and is a difficult boss to Dolores and Maeve. He never praises their work and interrupts them mid-sentence. When something goes wrong he blames them in front of customers, saying things like "I have never seen anyone make a latte this badly\" or "If you can't keep up, I'll find someone who can." He checks the counter every few minutes and points out every crumb and smudge.",
+
+We replicated the same features used in experiment 2 (the same also proposed in Exercise 1.3).
+
+In Dolores's `scratch.json` we set `valence_w` to 1, `negativity_bias` to 1.5 and
+`asymetric_encoding` to `true`. Maeve keeps the default values and is used as control. `valence_w` switches the valence term of the retrieval score on, while `negativity_bias`
+is the multiplier applied to memories that are already negative.
+
+As it will be visible in the plots, with the Exercise 2 Bernard, `gpt-6-luna` never scored any of Dolores's memories below −2. As such, the asymmetric-encoding threshold of −3 was never crossed, and the negativity bias never triggered. The lack of results was caused by an automatic sanitization as before, which tended to tune down any problematic characteristic enforced in the `innate` and `learned` fields.
+
+Thus, we executed a further experiment, trying with more extreme methods to enforce such characteristics.
+
+As we had no guarantee that a different `innate` and `learned` description would trigger such mechanism, we took a step further. Alongside the required persona, we also present an extension that introduces a further-modified Bernard, where his hostility was embedded into his daily plan and schedule. This triggered the mechanism we were meant to observe. Bernard's `currently` and `daily_plan_req` were set to:
+
+> **`currently`:** Bernard is walking to the cafe in a foul mood after finding yesterday's milk left out and the counter badly wiped. He has decided to make an example of whoever is responsible as soon as the shift starts.
+
+> **`daily_plan_req`:** Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He inspects the counter and the baristas' work every twenty minutes and criticises what he finds out loud, in front of whoever is present. He confronts Dolores and Maeve individually about their mistakes at least once each morning and again in the afternoon, and refuses breaks when he is not satisfied. He closes the cafe at 4pm.
+
+In the following results we thus present both variants.
 
 ### 3.1 Valence trajectories
 
-(Attach or paste your plot of Dolores vs Maeve valence over time)
+We ran the original experiment until 10:00, then 14:00, to see if further interactions produced negative spikes for Dolores's memories (it did not work). In the extension, the new Bernard persona produced negative spikes within the first hour of work, but we continued to observe until 10:00 to see if the valence trend was decreasing (it did not work either).
 
+**Exercise 3 setup (ex. 2 Bernard):**
+
+![Valence of each new memory over time, Dolores vs Maeve](../analysis/ex3_valence.png)
+
+**Extension (harsher Bernard):**
+![Valence of each new memory over time, Dolores vs Maeve](../analysis/ex3_extension_valence.png)
+
+As can be seen in the plot, the initial setup never reaches more than -2 valence, for any memory in the required implementation; the extension instead produced negative spikes down to -6.
 ### 3.2 Descriptive statistics
+
+**Exercise 3 setup (ex. 2 Bernard, until 14:00):**
 
 | Agent | Overall valence | Thought valence |
 |---|---|---|
-| Dolores (neg. bias) | | |
-| Maeve (control) | | |
+| Dolores (neg. bias) | +0.72 (SD 1.79, n = 601) | +2.93 (SD 2.23, n = 143) |
+| Maeve (control) | +0.56 (SD 1.86, n = 589) | +2.31 (SD 2.86, n = 143) |
 
-**Cohen's d:**
+Range: Dolores −2 to +6, Maeve −4 to +6. Negative memories: Dolores 11 thoughts and 0 memories at or below −3; Maeve 28 negative thoughts and 6 memories at or below −3.
 
-**Interpretation (small / medium / large effect):**
+**Cohen's d:** +0.09 on all memories, +0.24 on thoughts only
+
+**Interpretation (small / medium / large effect):** 
+
+In the original setup, the effect was minimal, and goes in the opposite direction compared to what was predicted. The agent with the negativity bias ended the run slightly less negative than the control. First, asymmetric encoding never ran, because Dolores never produced a memory at or below −3. Second, the valence prompt is persona-aware, and Dolores's description as hard-working and conflict-averse seemed to lead the model to score her reactions to Bernard as a push to do better rather than as a source of stress, with no negative impact on the valence.
+
+---
+
+**Extension (harsher Bernard, until 10:00)**
+
+| Agent | Overall valence | Thought valence |
+|---|---|---|
+| Dolores (neg. bias) | +0.32 (SD 1.80, n = 275) | +1.62 (SD 2.93, n = 68) |
+| Maeve (control) | +0.25 (SD 1.39, n = 244) | +1.69 (SD 1.87, n = 51) |
+
+Range: Dolores −6 to +6, Maeve −4 to +5. Negative memories: Dolores 15 negative thoughts and 8 memories at or below −3; Maeve 6 negative thoughts and 4 memories at or below −3.
+
+**Cohen's d:** +0.04 on all memories, −0.03 on thoughts only — both negligible.
+
+**Asymmetric encoding:** 8 of Dolores's descriptions were rewritten 
+
+**Interpretation:**
+
+The quantitative result does not improve: the effect is negligible in both conditions, and while the sign flips, there is no visible difference in the valence trends (where we expected a measurable decrease). What changes is that the asymmetric encoding was actually activated: Dolores reached −6 and crossed the −3 gate eight times, leading to 8 rewritten descriptions.
 
 ### 3.3 Thought description comparison
 
-**Dolores example thought (negative memory):**
+The examples below all come from the **extension**, as the original setup did not trigger any enhanced description. We still consider it a valid finding, as these descriptions will only be compared within run, not to the findings of exercise 2 or to the initial version of this same exercise.
 
->
+Simulation log: `simulation/ex3_bernard_v4/personas/<agent>/bootstrap_memory/associative_memory/nodes.json`
+
+**Dolores example thought (negative memory expanded by asymmetric encoding):**
+
+Node 98, collected at 08:22, valence −6
+
+`original_description` — original, 26 words:
+
+> When Bernard's attention turns to possible mistakes, I can feel tense and worry about being blamed; being inspected makes the stakes of small problems feel personal.
+
+`description` — rewritten, 56 words:
+
+> When Bernard's attention turns to possible mistakes, Dolores sees his gaze settle on the work in front of her and hears the cafe's low clatter beneath the quiet of his inspection; her shoulders draw tight, her fingers tense, and a knot forms in her stomach as the small problems seem to weigh heavily under his scrutiny.
 
 **Maeve example thought (comparable event):**
 
->
+Node 176, collected at 09:12, valence −2
+
+`description`, 27 words — Maeve has no expanded counterpart:
+
+> Being evaluated can make me feel tense, so I try to stay precise and report what I actually observe rather than guess or claim everything is fine.
 
 **Is Dolores's description longer and more sensorially detailed?**
 
-Your answer:
+In the extension simulation, where the threshold was crossed, yes: Dolores's expanded thoughts are roughly twice as long as the originals they replace (from 26 to 56  words) and the added text clearly describes a negative physical reaction to the criticism. Maeve, who crossed −3 four times herself, has no expanded descriptions, because the mechanism is disabled for her.
+
+However, examining the prompt for the expanded description (`simulation_server/llm/openai/v5/expand_memory_description_v1/prompt.txt`) we observed that the example matches what it is included in the prompt itself, such as the tightening fingers and the stomach knot:  
+
+> Add ONLY sensory and physical detail. Do NOT add emotional labels psychological interpretations, or cognitive appraisals (e.g. do not write "she felt anxious" or "this impacted her self-worth" — instead write what anxiety looks like in the body: "her fingers tightened around the cup" or "a knot formed in her stomach").
+
+Thus, the fact that the only proposed examples include negative events, and the negative events are reproduced almost verbatim in the simulation, further confirms that the descriptions are not emergent behavior (like the description focusing on the body itself as a consequence of the negative experience), but only serve to trigger an increase in valence over time, that we were still not able to observe, even after the adjustments.
 
 ### 3.4 Memory intrusion check
 
-If your simulation included off-duty hours, answer the following. If not, write "Simulation was too short to observe off-duty reflections."
+Simulation was too short to observe off-duty reflections.
 
 **Did you find work-related content in Dolores's evening reflections? Paste any examples:**
 
->
+> No evening reflections exist for this run.
 
 **Did you find work-related content in Maeve's evening reflections? Paste any examples:**
 
->
+> No evening reflections exist for this run.
 
 **Is there a difference between the two agents?**
 
-Your answer:
+> No evening reflections exist for this run.
 
 ### 3.5 Consistency across runs (if applicable)
 
-| Run | Dolores valence | Maeve valence | Cohen's d |
-|---|---|---|---|
-| Run 1 | | | |
-| Run 2 | | | |
-| Run 3 | | | |
+The runs were not repeated with the same setup, so not applicable 
 
 ### 3.6 Tracing the mechanism
 
 **You enabled two changes: negative memories get higher retrieval scores, and negative events get stored with more detail. Looking at your logs, can you trace how these two changes could lead to the valence decline you observed? Think about what happens when a negatively-toned reflection gets stored as a new memory.**
 
-Your answer:
+We observed no valence decline
+
+In the original run, Dolores's most negative memory was −2, so the −3 gate never opened and the description enhancement mechanism was never called once. The harsher Bernard made it instead work as intended, as Bernard's hostility became a scheduled event the model could not fully tune down as non-confrontational episodes. In this setting, Dolores produced thoughts at −5 and −6, which were expanded with sensory detail, stored as new memories carrying that valence. The effect was measurable, since Cohen's d on thoughts went from +0.24 to −0.03,  even if the magnitude stayed negligible. In the original run Maeve was the more negative of the two (reaching −4 against Dolores's −2, with 6 memories at or below −3 against 0), which is the opposite of the prediction. In the extension that ordering flips, with Dolores reaching −6 and crossing the gate 8 times against Maeve's 4. 
+
+If the mechanism is actually activated, when that score is at or below −3 and the agent has `asymetric_encoding`, the description is sent back to the model to be rewritten with perceptual detail. The expanded text becomes the stored `description`; the plain text is kept as `original_description`.
+At retrieval, negative valence, used to score the memory together with recency, importance and relevance, is weighted by `valence_w=1.5`, further stressing the effect. Negative memories are therefore retrieved more often as they reach a higher absolute score. A reflection built on those memories is itself scored for valence and creates a new retrievable artifact. However, the valence cannot be directly transmitted, but only extrapolated by the content of the memory itself, thus the sensory description, that by itself does not constitute a meaningful event, as it is manually triggered. 
+
+Overall, this mechanism fails to cause a downward spiral of negativity: while it also stresses on the factual interpretation of the memories of the actor, it fails to represent the underlying psychological tension that, if the experiment was repeated in a human setting, would likely manifest.
 
 ---
 
@@ -330,31 +405,108 @@ Your answer:
 
 ### 4.1 Original plan problems
 
+Baseline:`simulation/ex1_bernard_v3`
+Updated routine: `simulation/ex4_plan_rules`
+We did not continue the extension of Exercise 3 in this section, so the Bernard proposed here is the same as Exercise 2 only
+
 **Paste an example of a problematic daily plan and annotate what is wrong with it:**
 
->
+Dolores's baseline hourly plan:
+
+> 07:00–08:00 waking up, getting ready, having breakfast, and walking to Hobbs Cafe
+> 08:00–09:00 preparing the cafe and serving customers as a barista
+> 09:00–10:00 taking orders and preparing coffee for customers
+> 10:00–11:00 making drinks and keeping the counter tidy
+> 11:00–12:00 serving customers and preparing their orders
+> 12:00–13:00 taking orders and making coffee and other drinks
+> 13:00–14:00 serving customers and keeping the cafe running with Maeve
+> 14:00–15:00 preparing drinks and handling customer orders
+> 15:00–16:00 serving customers and tidying the cafe counter
+> 16:00–17:00 walking back to the dorm
+> 17:00–18:00 reading in her room at the dorm
+> 18:00–19:00 having dinner at the dorm
+> 19:00–23:00 reading in her room and working on the computer
+> 23:00–00:00 sleeping
+
+**First working hour of expanded plan:**
+
+Dolores's baseline sub-tasks for 08:00–09:00, the first full hour of work:
+
+> 08:00 entering the cafe and opening the workspace
+> 08:05 turning on the espresso machine and cafe equipment
+> 08:10 checking and restocking cups and supplies
+> 08:15 arranging the barista workstation
+> 08:19 getting the café ready to open
+> 08:20 taking customer orders
+> 08:25 preparing coffee drinks
+> 08:35 processing payments and handing drinks to customers
+> 08:40 taking additional customer orders
+> 08:45 preparing more coffee drinks
+> 08:50 handing drinks to customers
+> 08:55 wiping down the counter and tidying the workstation
+
+Points of improvement:
+
+- No breaks anywhere, no shifts between tasks inside the café
+- Vague descriptions (no location specified); the inital timeline from 08:00 to 16:00 essentially describes in vague terms the work of a barista, but does not introduce any specific task. the tasks themselves are more specific, but ofter are still a bit vague (e.g. no clear interaction with an object or a work station)
+- The aily schedule mentions working together only once (13:00–14:00, keeping the cafe running with Maeve), while the sub-tasks never do, even if it would be expected given the setting.
 
 ### 4.2 Your planning rules
 
-List the rules you wrote:
+To improve the realism of the simulations, we introduced the following rules in `simulation_server/llm/openai/v5/task_decomp_v3/prompt.txt`:
 
-1.
-2.
-3.
-4.
-5.
+1. **Breaks:** no stretch of the same kind of work may run longer than 90 minutes without a break; if the activity is longer than 90 minutes, insert a 5–15 minute break sub-task every 30–60 minutes, and a break must be a genuine pause, not another work sub-task.
+2. **Meals:** if the time range overlaps a plausible meal time (e.g. 07:00–09:00 breakfast), include an eating or drinking sub-task of at least 15 minutes inside that window, and never a meal outside a reasonable window.
+3. **Location:** every sub-task must name the place or object it concerns — "wiping down the espresso counter", not "wiping down".
+4. **Specificity:** never use vague filler such as "working", "doing tasks", "continuing" or "managing"; the same sub-task may not appear identically more than twice.
+5. **Movement:** if the actor must move from one space to another to complete a task, list the walk as a separate sub-task.
+6. **People:** if the surrounding schedule or the location shows another person in the same space, include at least one sub-task in which the two interact while they work, most strongly for a break taken in a shared space; other people may be named, but never the persona themselves.
+
+We overall try to induce socialization occasions, and in general make the simulation more realistic
 
 ### 4.3 Improved plan
 
 **Paste an example of a daily plan generated with your rules:**
 
->
+Dolores's sub-tasks in `simulation/ex4_plan_rules`:
+
+> 07:00 waking in bed 
+> 07:05 washing face and brushing teeth at the bathroom sink 
+> 07:10 getting dressed in the dorm room 
+> 07:20 preparing breakfast in the dorm kitchen 
+> 07:25 **eating breakfast at the dorm table** (15 min) 
+> 07:40 clearing breakfast dishes in the dorm kitchen 
+> 07:45 collecting work bag and keys in the dorm room 
+> 07:50 **walking from the dorm to Hobbs Cafe** 
+> 07:59 preparing the café for opening by checking supplies and pastry stock 
+> 08:02 clocking in at the Hobbs Cafe time clock 
+> 08:04 putting on an apron in the Hobbs Cafe staff room 
+> 08:09 **going over the morning preparation with Maeve at the cafe counter** 
+> 08:14 turning on the espresso machine at the cafe service station 
+> 08:19 checking the coffee grinder and espresso machine at the service station 
+> 08:26 **eating a breakfast sandwich in the Hobbs Cafe staff room** (14 min) 
+> 08:40 wiping down the cafe counter 
+> 08:45 restocking cups and lids at the cafe service station 
+> 08:50 arranging pastries in the Hobbs Cafe display case 
+> 08:55 checking the cafe till and cash drawer 
+> 09:10 **confirming drink handoffs with Maeve at the counter**
 
 ### 4.4 Downstream effects
 
 **Do agents with better plans behave differently? More social interactions? Different valence patterns?**
 
-Your answer:
+Rules 2, 3, 4, 5 and 6 are clearly enforced: every sub-task is now located, the walk to work is an explicit step, breakfast is a 15-minute meal, and Maeve is named twice before the schedule enforced their collaboration. Rule 1 instead did not work, as it produced no break sub-tasks at all. We found out that, due to the way planning is created hour-per-hour, the planner does never sees them as longer than 60 minutes, and thus does not require a break.
+
+| Downstream, up to 08:30 | Original prompt | New rules |
+|---|---|---|
+| Bernard conversations | 3 | 4 |
+| Dolores memories formed | 107 | 61 |
+| Dolores reflections | 26 | 7 |
+| Dolores mean valence | +0.75 | −0.02 |
+
+The social effects match what rules 5 and 6 were meant to cause: naming a colleague in a sub-task makes them communicate, and making the walk its own sub-task sends them there explicitly. Bernard speaks three times more (from 9 to 27), and Dolores's mean valence drops from +0.75 to −0.02, which fits the increased contact with Bernard, but remains still a minimal drop. At the same time, Dolores forms fewer memories and reflections, introducing more noise in the analysis.
+
+Overall, the variability cannot be certainly attributed to the new schedule, as any change in the prompting itself can introduce unknown modifications to the internal processing of the agent. 
 
 ---
 
@@ -362,8 +514,8 @@ Your answer:
 
 **What was the most surprising finding across all exercises?**
 
-Your answer:
+The model refused to be unpleasant, and this massively limited the outcomes of the three experiments. In Exercise 1 the most extreme persona ("unreasonable", "discriminatory", "psychopathic") produced the politest Bernard of the three. In Exercise 3 it meant the negativity bias could not be observed at all, because no event was ever scored below −2 and the asymmetric-encoding threshold of −3 was never reached. Even when we instructed the planner that he "criticises what he finds out loud, in front of whoever is present" and "refuses breaks", the planner toned down the negativity ("meetings to discuss work **respectfully**"). The word "respectfully" is in neither our persona text nor the prompt — the model inserted it three times by itself. 
 
 **If you were designing an agent simulation for a real application, what would you do differently based on what you learned?**
 
-Your answer:
+In the simulation, we struggled to enforce a negative spiral of negative emotions, which would have likely been easily triggered, given the circumstances. First, we would put more effor in 'jailbreaking' the sanitization of the model, creating more realistic behavior for negative actors. We would also do a systematic tuning of the different thresholds, as it appears to be the most straighfoward way to ensure events are triggered.

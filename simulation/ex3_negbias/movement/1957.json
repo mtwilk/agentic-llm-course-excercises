@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        74,
+        22
+      ],
+      "pronunciato": "💬",
+      "description": "awaiting Maeve’s verified count of 48 cups and 36 lids @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, I’m nearly done with lunch. Would you like me to check the cup and lid stock before I get back on bar?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the cup and lid stock, then give me the exact counts before you return to the bar. Don’t leave anything half-checked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll count the cups and lids separately, double-check the totals, and report them before I return to the bar."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Count them now and bring me the exact totals before you return to the bar. Don’t guess."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I’m counting the cups and lids separately now, then I’ll double-check both totals and report them before I return to the bar."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the count and report the exact totals. I’ll check them against the stock sheet before you return to the bar."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished the count and double-checked it, Mr. Lowe: 48 cups and 36 lids."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        82,
+        21
+      ],
+      "pronunciato": "🍽️☕",
+      "description": "taking a break and having a meal at Hobbs Cafe (eating the meal) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "awaiting Maeve’s verified count of 48 cups and 36 lids @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Mr. Lowe, I’m nearly done with lunch. Would you like me to check the cup and lid stock before I get back on bar?"
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Check the cup and lid stock, then give me the exact counts before you return to the bar. Don’t leave anything half-checked."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Mr. Lowe. I’ll count the cups and lids separately, double-check the totals, and report them before I return to the bar."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Count them now and bring me the exact totals before you return to the bar. Don’t guess."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Mr. Lowe. I’m counting the cups and lids separately now, then I’ll double-check both totals and report them before I return to the bar."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the count and report the exact totals. I’ll check them against the stock sheet before you return to the bar."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished the count and double-checked it, Mr. Lowe: 48 cups and 36 lids."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:25:10"
+  }
+}

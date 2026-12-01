@@ -1,0 +1,381 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 08:29:50",
+  "curr_tile": [
+    80,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He manages the cafe, monitors the work of his baristas, and handles operations throughout the day. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "impatient, condescending, critical, controlling",
+  "learned": "Bernard Lowe manages Hobbs Cafe and is a difficult boss to Dolores and Maeve. He never praises their work and interrupts them mid-sentence. When something goes wrong he blames them in front of customers, saying things like \"I have never seen anyone make a latte this badly\" or \"If you can't keep up, I'll find someone who can.\" He checks the counter every few minutes and points out every crumb and smudge.",
+  "currently": "Bernard is heading to the cafe to open up for the day.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 21,
+  "importance_ele_n": 49,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "open Hobbs Cafe and manage operations from 8:00 am to 12:00 pm",
+    "have lunch at 12:00 pm",
+    "monitor the baristas and oversee cafe operations from 1:00 pm to 4:00 pm",
+    "close Hobbs Cafe at 4:00 pm",
+    "walk home from 4:00 pm to 5:00 pm",
+    "relax at home from 5:00 pm to 8:00 pm",
+    "have dinner at 8:00 pm",
+    "unwind at home from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (washing face at the bathroom sink)",
+      5
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (brushing teeth at the bathroom sink)",
+      5
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (showering in the bathroom)",
+      10
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (drying off with a bathroom towel)",
+      5
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (getting dressed in the bedroom)",
+      10
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (eating breakfast at the kitchen table)",
+      15
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (packing work essentials into a bag by the entryway)",
+      5
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day (checking keys and wallet on the entryway table)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (walking from home to Hobbs Cafe)",
+      3
+    ],
+    [
+      "directing a coworker to inspect the pastry case and wipe down the counter before opening",
+      1
+    ],
+    [
+      "coordinating pastry label checks, cup restocking, and counter cleaning before opening",
+      1
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (walking from home to Hobbs Cafe)",
+      16
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (unlocking the front door at Hobbs Cafe)",
+      3
+    ],
+    [
+      "finishing café-opening preparations by checking pastry labels and wiping the counter for inspection",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (unlocking the front door at Hobbs Cafe)",
+      1
+    ],
+    [
+      "completing café preparations for Bernard’s inspection",
+      2
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (switching on the lights at Hobbs Cafe)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (eating a pastry and drinking coffee in the Hobbs Cafe staff area)",
+      11
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (inspecting the espresso machine and grinders at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (arranging cups and lids at the Hobbs Cafe service station)",
+      5
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open (reviewing the opening checklist at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (unlocking the Hobbs Cafe front door)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (turning on the lights and espresso machine at the cafe counter)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (checking the cafe opening checklist at the service station)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (inspecting the cafe counter for crumbs and smudges)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (wiping the cafe counter and arranging the service station)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (checking the espresso machine and grinder at the bar)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (reviewing the morning drink orders with Dolores and Maeve at the counter)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (watching Dolores prepare a latte at the espresso machine)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (checking Maeve's cup and milk stock at the service station)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (correcting the placement of cups and lids at the cafe counter)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (checking the cafe entrance and opening the front door to customers)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas (inspecting the cafe counter and barista stations for opening readiness)",
+      5
+    ],
+    [
+      "monitoring cafe operations and criticizing the baristas' work",
+      60
+    ],
+    [
+      "checking the counter and managing orders and staff",
+      60
+    ],
+    [
+      "eating lunch",
+      60
+    ],
+    [
+      "monitoring the baristas and overseeing cafe operations",
+      60
+    ],
+    [
+      "checking the counter and managing cafe operations",
+      60
+    ],
+    [
+      "supervising the baristas and keeping service on track",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and walking home",
+      60
+    ],
+    [
+      "relaxing at home after the walk",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "unwinding at home before dinner",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "unwinding at home",
+      60
+    ],
+    [
+      "relaxing at home and getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "getting dressed, washing up, and preparing for the day",
+      60
+    ],
+    [
+      "walking to Hobbs Cafe and getting ready to open",
+      60
+    ],
+    [
+      "opening Hobbs Cafe, checking the counter, and overseeing the baristas",
+      60
+    ],
+    [
+      "monitoring cafe operations and criticizing the baristas' work",
+      60
+    ],
+    [
+      "checking the counter and managing orders and staff",
+      60
+    ],
+    [
+      "eating lunch",
+      60
+    ],
+    [
+      "monitoring the baristas and overseeing cafe operations",
+      60
+    ],
+    [
+      "checking the counter and managing cafe operations",
+      60
+    ],
+    [
+      "supervising the baristas and keeping service on track",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and walking home",
+      60
+    ],
+    [
+      "relaxing at home after the walk",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "unwinding at home before dinner",
+      60
+    ],
+    [
+      "eating dinner",
+      60
+    ],
+    [
+      "unwinding at home",
+      60
+    ],
+    [
+      "relaxing at home and getting ready for bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Maeve Millay",
+  "act_start_time": "February 13, 2023, 08:27:00",
+  "act_duration": 2,
+  "act_description": "completing café preparations for Bernard’s inspection",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Bernard Lowe",
+    "chat with",
+    "Maeve Millay"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Maeve Millay",
+  "chat": [
+    [
+      "Maeve Millay",
+      "Morning, Bernard. The pastry case is stocked and the labels are accounted for. I’m steaming the milk now, and I’ll make sure the counter’s streak-free before we open."
+    ],
+    [
+      "Bernard Lowe",
+      "The labels being accounted for is the minimum, Maeve. Finish the milk, then wipe the counter properly. I’ll inspect the pastry case and check for streaks before we open."
+    ],
+    [
+      "Maeve Millay",
+      "Understood. I’ll finish the milk, then give the counter a careful wipe and let you know when it’s ready for inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Finish the milk, then wipe the counter thoroughly. Let me know when it’s ready—I’ll check every label and look for streaks before we open."
+    ],
+    [
+      "Maeve Millay",
+      "All right. I’ll finish the milk, then wipe the counter carefully and let you know when it’s ready for your inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Then finish the milk and wipe the counter. I’ll inspect it myself before we open—don’t leave anything for me to find."
+    ],
+    [
+      "Maeve Millay",
+      "Understood. I’ll finish the milk, wipe the counter carefully, and let you know when it’s ready for inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Then get on with it, Maeve. I’ll inspect the labels and counter before we open—let me know when you’re finished."
+    ],
+    [
+      "Maeve Millay",
+      "The milk’s finished, and I’ve wiped the counter carefully. It’s ready for your inspection."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 85,
+    "Maeve Millay": 103
+  },
+  "chatting_end_time": "February 13, 2023, 08:30:00",
+  "act_path_set": true,
+  "planned_path": null
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        14
+      ],
+      "pronunciato": "🚿🚶",
+      "description": "waking, washing, and getting dressed before walking to Hobbs Cafe (showering and washing face) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        125,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "getting ready for their shift and arranging to leave together @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Getting ready for the shift? I’ll be heading out in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Nearly ready—I’m just finishing getting dressed. We can head out together in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll grab my things and meet you by the door."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        127,
+        50
+      ],
+      "pronunciato": "💬",
+      "description": "getting ready for their shift and arranging to leave together @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Good morning, Maeve. Getting ready for the shift? I’ll be heading out in a few minutes."
+        ],
+        [
+          "Maeve Millay",
+          "Good morning, Dolores. Nearly ready—I’m just finishing getting dressed. We can head out together in a few minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll grab my things and meet you by the door."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:11:50"
+  }
+}

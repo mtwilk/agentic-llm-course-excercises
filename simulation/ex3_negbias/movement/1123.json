@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing drink orders by keeping the counter clear and checking each drink and customer name against the ticket before handoff @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The queue is building. Finish rinsing those pitchers, clear the station, then verify the next drink against the order before you hand it over. Don’t just tell me it’s done—I’ll check it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish rinsing the pitchers, clear the station, and check the next drink against its order before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it, Maeve. Keep the station clear, and check the label against the order before you hand over the drink."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished rinsing the pitchers and cleared the station. The label matches the order—I’m handing the drink over now."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the station clear and move to the next order. Verify the drink against the ticket before you hand it over."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the station clear and check the next drink against its ticket before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Take the next ticket, keep the station clear, and verify the drink and name before handing it over. I’ll keep an eye on the queue."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve taken the next ticket. I’ll keep the station clear and check the drink and customer’s name against it before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then complete the check before you hand it over, Maeve. Keep the queue moving and the station clear."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve checked the drink and customer’s name against the ticket. They match, so I’m handing it over and moving to the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Take the next ticket and keep the counter clear. Check the drink and name against the order before you hand it over; I’ll watch the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m taking the next ticket, keeping the counter clear, and checking the drink and customer’s name against it before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the check before handing it over. Keep the counter clear, Maeve—I’m watching the queue."
+        ],
+        [
+          "Maeve Millay",
+          "I’m checking the drink and customer’s name against the ticket now. The counter’s clear; I’ll hand it over once they match."
+        ],
+        [
+          "Bernard Lowe",
+          "Then complete the check and hand it over only if it matches. Take the next ticket afterward, and keep that counter clear."
+        ],
+        [
+          "Maeve Millay",
+          "The drink and name match the ticket, so I’m handing it over now. I’ll take the next order and keep the counter clear."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️",
+      "description": "making coffee and keeping the counter running at Hobbs Cafe (checking the espresso machine and coffee supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "managing drink orders by keeping the counter clear and checking each drink and customer name against the ticket before handoff @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. The queue is building. Finish rinsing those pitchers, clear the station, then verify the next drink against the order before you hand it over. Don’t just tell me it’s done—I’ll check it."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll finish rinsing the pitchers, clear the station, and check the next drink against its order before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it, Maeve. Keep the station clear, and check the label against the order before you hand over the drink."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished rinsing the pitchers and cleared the station. The label matches the order—I’m handing the drink over now."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the station clear and move to the next order. Verify the drink against the ticket before you hand it over."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the station clear and check the next drink against its ticket before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Take the next ticket, keep the station clear, and verify the drink and name before handing it over. I’ll keep an eye on the queue."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve taken the next ticket. I’ll keep the station clear and check the drink and customer’s name against it before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then complete the check before you hand it over, Maeve. Keep the queue moving and the station clear."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve checked the drink and customer’s name against the ticket. They match, so I’m handing it over and moving to the next order."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Take the next ticket and keep the counter clear. Check the drink and name against the order before you hand it over; I’ll watch the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’m taking the next ticket, keeping the counter clear, and checking the drink and customer’s name against it before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the check before handing it over. Keep the counter clear, Maeve—I’m watching the queue."
+        ],
+        [
+          "Maeve Millay",
+          "I’m checking the drink and customer’s name against the ticket now. The counter’s clear; I’ll hand it over once they match."
+        ],
+        [
+          "Bernard Lowe",
+          "Then complete the check and hand it over only if it matches. Take the next ticket afterward, and keep that counter clear."
+        ],
+        [
+          "Maeve Millay",
+          "The drink and name match the ticket, so I’m handing it over now. I’ll take the next order and keep the counter clear."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:06:10"
+  }
+}

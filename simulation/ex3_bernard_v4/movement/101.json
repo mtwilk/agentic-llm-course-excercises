@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        14
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "eating breakfast, getting ready, and walking to Hobbs Cafe (eating breakfast) @ the Ville:Bernard Lowe's apartment:main room:refrigerator",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        122,
+        47
+      ],
+      "pronunciato": "💬",
+      "description": "waiting for the toaster while getting a mug ready @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. How's breakfast coming along? I'll grab something once you're done with the toaster."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Just about done—give me another minute and the toaster’s all yours."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, no rush. I’ll get my mug ready while I wait."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        123,
+        46
+      ],
+      "pronunciato": "💬",
+      "description": "waiting for the toaster while getting a mug ready @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. How's breakfast coming along? I'll grab something once you're done with the toaster."
+        ],
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Just about done—give me another minute and the toaster’s all yours."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, no rush. I’ll get my mug ready while I wait."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:15:50"
+  }
+}

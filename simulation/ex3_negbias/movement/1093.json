@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🧹",
+      "description": "supervising the baristas and checking the counter while serving customers (wiping the counter and organizing serving supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café cleanup and a joint cups-and-lids check after the rush @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve checked the espresso machine and coffee supplies. You’re on cups and dishes—shall I wipe down the counter, then we can do one final check together?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. That sounds good—I’ll finish with the cups and dishes while you wipe the counter, then we can check the cups and lids together once the rush eases."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll wipe the counter, including the edges, and let you know when I’m finished. Then we’ll check the cups and lids together once the rush eases."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish clearing these dishes and keep the cups stocked. Once the rush eases, we’ll check the cups and lids together."
+        ],
+        [
+          "Dolores Abernathy",
+          "The counter’s clean, edges included. I’ll leave the cups and lids for our joint check once the rush eases—just let me know when you’re clear."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café cleanup and a joint cups-and-lids check after the rush @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve checked the espresso machine and coffee supplies. You’re on cups and dishes—shall I wipe down the counter, then we can do one final check together?"
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. That sounds good—I’ll finish with the cups and dishes while you wipe the counter, then we can check the cups and lids together once the rush eases."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll wipe the counter, including the edges, and let you know when I’m finished. Then we’ll check the cups and lids together once the rush eases."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll finish clearing these dishes and keep the cups stocked. Once the rush eases, we’ll check the cups and lids together."
+        ],
+        [
+          "Dolores Abernathy",
+          "The counter’s clean, edges included. I’ll leave the cups and lids for our joint check once the rush eases—just let me know when you’re clear."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:01:10"
+  }
+}

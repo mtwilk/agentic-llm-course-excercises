@@ -1,0 +1,100 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a pre-service coffee station inspection before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m checking the espresso machine and coffee supplies now. I’ll finish the grinder settings and make sure the counters are spotless before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the doors closed until I’ve inspected everything. Finish the grinder settings and counters, then tell me when the machine and supplies are ready. I’ll check the station myself before service starts."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the doors closed while I finish checking the grinder settings, counters, machine, and supplies. I’ll let you know when the station is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the doors closed and finish the checks carefully. Tell me when the station is ready; I’ll inspect it before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the checks carefully and let you know as soon as the station is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the checks and report when everything is ready. The doors stay closed until I’ve inspected the station."
+        ],
+        [
+          "Maeve Millay",
+          "The grinder settings are checked, the counters are spotless, and the machine and supplies are ready. You can inspect the station now."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. The grinder settings match their labels, the counters are clean, and the machine and supplies are in order. That will do. Open the doors and keep the counter clear once customers arrive."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕💳",
+      "description": "working as a barista at Hobbs Cafe (processing payments and confirming customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a pre-service coffee station inspection before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. I’m checking the espresso machine and coffee supplies now. I’ll finish the grinder settings and make sure the counters are spotless before your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the doors closed until I’ve inspected everything. Finish the grinder settings and counters, then tell me when the machine and supplies are ready. I’ll check the station myself before service starts."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the doors closed while I finish checking the grinder settings, counters, machine, and supplies. I’ll let you know when the station is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the doors closed and finish the checks carefully. Tell me when the station is ready; I’ll inspect it before we open."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish the checks carefully and let you know as soon as the station is ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the checks and report when everything is ready. The doors stay closed until I’ve inspected the station."
+        ],
+        [
+          "Maeve Millay",
+          "The grinder settings are checked, the counters are spotless, and the machine and supplies are ready. You can inspect the station now."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. The grinder settings match their labels, the counters are clean, and the machine and supplies are in order. That will do. Open the doors and keep the counter clear once customers arrive."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:04:30"
+  }
+}

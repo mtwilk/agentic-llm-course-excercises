@@ -90,6 +90,13 @@ func (p *Persona) percieve(m *maze.Maze) []memory.NodeId {
 		keywords = append(keywords, subject)
 		keywords = append(keywords, object)
 
+		// EX3: where valence enters the simulation. The model scores this event from
+		// -10 to +10 with the valence_event prompt, identically for every agent -- the
+		// negativity bias does not change the score, so a harsh remark from Bernard is
+		// rated just as negative for Maeve as for Dolores. What differs is what happens
+		// next: expandMemoryDescription (persona.go) rewrites the description with extra
+		// sensory detail if the score is <= -3 and this agent has asymmetric encoding,
+		// and negativityBias (retrieve.go) later over-weights the memory when retrieving.
 		importance := p.cognition.GenerateImportanceScore(p, memory.NodeTypeEvent, percievedEvent.Description)
 		valence := p.cognition.GenerateValenceScore(p, memory.NodeTypeEvent, percievedEvent.Description)
 

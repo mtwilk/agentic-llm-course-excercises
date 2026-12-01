@@ -1,0 +1,156 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a factual handoff-log review while Dolores checks the milk and counter @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish the order, then check the milk and counter and bring me the handoff log. Yesterday’s entries don’t confirm times or initials, so I’m not assigning blame until I’ve reviewed the record. I’ll inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish this order, check the milk and counter, then bring you the handoff log. I’ll report only what the entries confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the report factual—no guesses about responsibility. Bring me the log when you’ve finished the check."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. The log doesn’t confirm the times or initials, so I won’t guess about responsibility. I’ll finish the check and bring it to you."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the milk properly stored and the station clear while you finish the check. Bring me the log afterward; I’ll review what it can actually establish before drawing any conclusions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the milk stored properly and the station clear, then bring you the log after I finish checking. I’ll note anything the record doesn’t establish."
+        ],
+        [
+          "Bernard Lowe",
+          "Proceed. Keep the milk stored properly, and bring me the log once your check is complete. I’ll review the entries and inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll finish checking the milk and counter, then bring you the handoff log and note that the times and initials aren’t confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Bring me the log as soon as the check is complete. I’ll verify the entries myself; don’t fill in any gaps with assumptions. I’ll inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll bring you the log as soon as the check is complete and leave any gaps unfilled."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the check and bring me the log. Keep service moving; I’ll review the record when it’s ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep service moving, finish the check, and bring you the log without making assumptions."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. I’ll inspect the station in twenty minutes; bring me the log as soon as your check is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the check and bring you the log as soon as it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Get back to the order and bring me the log when the check is complete."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "directing a factual handoff-log review while Dolores checks the milk and counter @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, finish the order, then check the milk and counter and bring me the handoff log. Yesterday’s entries don’t confirm times or initials, so I’m not assigning blame until I’ve reviewed the record. I’ll inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish this order, check the milk and counter, then bring you the handoff log. I’ll report only what the entries confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the report factual—no guesses about responsibility. Bring me the log when you’ve finished the check."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. The log doesn’t confirm the times or initials, so I won’t guess about responsibility. I’ll finish the check and bring it to you."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the milk properly stored and the station clear while you finish the check. Bring me the log afterward; I’ll review what it can actually establish before drawing any conclusions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the milk stored properly and the station clear, then bring you the log after I finish checking. I’ll note anything the record doesn’t establish."
+        ],
+        [
+          "Bernard Lowe",
+          "Proceed. Keep the milk stored properly, and bring me the log once your check is complete. I’ll review the entries and inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll finish checking the milk and counter, then bring you the handoff log and note that the times and initials aren’t confirmed."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Bring me the log as soon as the check is complete. I’ll verify the entries myself; don’t fill in any gaps with assumptions. I’ll inspect the station again in twenty minutes."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll bring you the log as soon as the check is complete and leave any gaps unfilled."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the check and bring me the log. Keep service moving; I’ll review the record when it’s ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep service moving, finish the check, and bring you the log without making assumptions."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it. I’ll inspect the station in twenty minutes; bring me the log as soon as your check is finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish the check and bring you the log as soon as it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Get back to the order and bring me the log when the check is complete."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "serving customers and preparing drinks at Hobbs Cafe (wiping down the counter and clearing used equipment) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:58:10"
+  }
+}

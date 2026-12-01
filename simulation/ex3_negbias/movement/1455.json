@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping the counter clear and verifying drinks against tickets and customer names before handoff @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I’ve cleared the counter and wiped up the spill. I’m checking each drink against its ticket before I hand it over—let me know if you’d like me to take care of anything else."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the counter clear and continue matching each drink to its ticket and customer’s name before handing it over. I’ll check the surfaces myself and keep an eye on the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the counter clear and check each drink against its ticket and name before handing it over."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "making coffee and keeping the counter running at Hobbs Cafe (rinsing used equipment and resetting the counter) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping the counter clear and verifying drinks against tickets and customer names before handoff @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I’ve cleared the counter and wiped up the spill. I’m checking each drink against its ticket before I hand it over—let me know if you’d like me to take care of anything else."
+        ],
+        [
+          "Bernard Lowe",
+          "Keep the counter clear and continue matching each drink to its ticket and customer’s name before handing it over. I’ll check the surfaces myself and keep an eye on the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the counter clear and check each drink against its ticket and name before handing it over."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:01:30"
+  }
+}

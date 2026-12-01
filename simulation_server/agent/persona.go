@@ -286,6 +286,13 @@ func New(name string, assocMem *memory.Associative, spatialMem *memory.Spatial, 
 	}
 }
 
+// EX3: asymmetric sensory encoding. A memory at or below valence -3 is not stored as
+// the plain description the agent perceived: it is sent back to the model, which
+// rewrites it with expanded perceptual and bodily detail (the expand_memory_description
+// prompt). The unexpanded text is kept beside it as original_description in nodes.json,
+// so the two can be compared afterwards. The gate below is why only Dolores gets this:
+// asymetric_encoding is true in her scratch.json and false for everyone else. The
+// asymmetry is deliberate -- there is no matching expansion for positive memories.
 func (p *Persona) expandMemoryDescription(valence int, chat []memory.Utterance, description string) string {
 	if valence > -3 || !p.state.AsymetricEncoding {
 		return description

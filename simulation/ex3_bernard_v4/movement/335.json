@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        21
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "eating breakfast, getting ready, and walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "waking up, having breakfast, and walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        76,
+        29
+      ],
+      "pronunciato": "💬",
+      "description": "being reminded to put away the milk and clean the cafe counter @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Good morning, Bernard. I’m heading to the cafe now."
+        ],
+        [
+          "Bernard Lowe",
+          "Morning. I found milk left out and the counter badly wiped yesterday. When we get in, I expect you to make sure everything is clean and properly put away. Don’t give me another reason to repeat myself."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check the milk and make sure the counter’s clean when we get in."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:54:50"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕📦",
+      "description": "opening Hobbs Cafe and preparing the counter for service (stocking cups, lids, napkins, and other service supplies) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕🥛",
+      "description": "preparing the cafe and serving customers as a barista at Hobbs Cafe (checking milk and other drink supplies) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "working as a barista at Hobbs Cafe with Dolores (wiping down the counter and work surfaces) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:32:40"
+  }
+}

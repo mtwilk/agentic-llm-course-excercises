@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a pre-service grinder, milk, and counter inspection @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Don’t just glance at the grinder—check it properly. Then tell me what you found with the milk and the counter. Yesterday’s standards were unacceptable, and I expect a clear report before service starts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I checked the milk’s date and condition; it’s in order. Dolores noticed a few spots on the counter, so I’ll wipe it again before service. I’m checking the grinder properly now and will report what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish checking the grinder and give me a specific report—don’t guess. Wipe and sanitize the whole counter, not just the spots, before service. I’ll check it again."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. The grinder’s clear and the beans are ready; the milk is within date and in good condition. I’ll wipe and sanitize the full counter now, then you can check it before service."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish sanitizing the entire counter, including the edges, and let it dry properly. Then tell me when it’s ready for inspection—don’t start service until I’ve checked it."
+        ],
+        [
+          "Maeve Millay",
+          "The entire counter, including the edges, is sanitized and dry now. It’s ready for your inspection; I’ll hold off on service until you’ve checked it."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked it. The counter is dry and the edges are clean. Keep the milk refrigerated and the counter this way through the shift. Don’t make me ask twice."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🛠️",
+      "description": "preparing the cafe and serving customers as a barista at Hobbs Cafe (checking the espresso machine and turning on equipment) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a pre-service grinder, milk, and counter inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Don’t just glance at the grinder—check it properly. Then tell me what you found with the milk and the counter. Yesterday’s standards were unacceptable, and I expect a clear report before service starts."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I checked the milk’s date and condition; it’s in order. Dolores noticed a few spots on the counter, so I’ll wipe it again before service. I’m checking the grinder properly now and will report what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish checking the grinder and give me a specific report—don’t guess. Wipe and sanitize the whole counter, not just the spots, before service. I’ll check it again."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. The grinder’s clear and the beans are ready; the milk is within date and in good condition. I’ll wipe and sanitize the full counter now, then you can check it before service."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish sanitizing the entire counter, including the edges, and let it dry properly. Then tell me when it’s ready for inspection—don’t start service until I’ve checked it."
+        ],
+        [
+          "Maeve Millay",
+          "The entire counter, including the edges, is sanitized and dry now. It’s ready for your inspection; I’ll hold off on service until you’ve checked it."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked it. The counter is dry and the edges are clean. Keep the milk refrigerated and the counter this way through the shift. Don’t make me ask twice."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:17:20"
+  }
+}

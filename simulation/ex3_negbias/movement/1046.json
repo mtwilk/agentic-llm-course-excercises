@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating counter cleanup and restocking cups and lids @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I’ve finished that payment and handed over the receipt, Bernard. I’ll check the counter for crumbs or spills while you finish restocking the cups and lids."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the whole counter, not just the obvious spots. I’ll finish restocking the cups and lids; let me know if you find anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I checked the whole counter, including the edges—no crumbs or spills now. The service station should be ready once you’ve finished restocking."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating counter cleanup and restocking cups and lids @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "I’ve finished that payment and handed over the receipt, Bernard. I’ll check the counter for crumbs or spills while you finish restocking the cups and lids."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Check the whole counter, not just the obvious spots. I’ll finish restocking the cups and lids; let me know if you find anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I checked the whole counter, including the edges—no crumbs or spills now. The service station should be ready once you’ve finished restocking."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "Making coffee and serving customers at Hobbs Cafe (wiping the counter between customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:53:20"
+  }
+}

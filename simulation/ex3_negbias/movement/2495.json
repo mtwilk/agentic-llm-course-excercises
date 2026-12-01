@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supervising the espresso counter cleanup and returning to the queue to match drinks with tickets @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, finish wiping the espresso area and clear those dishes completely. Keep the counter open, then tell me when you’re done. I’ll inspect it myself."
+        ],
+        [
+          "Maeve Millay",
+          "All right, Bernard. I’ll finish wiping the espresso area and clear the dishes, then I’ll let you know when the counter’s open."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it properly. Check behind the machine for streaks, clear every dish, and keep the counter open. I’ll inspect when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check behind the machine for streaks, clear every dish, and keep the counter open. I’ll let you know when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll keep an eye on the queue. Finish clearing the dishes, then call me over for the inspection—don’t assume it’s ready until I’ve checked it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll clear the dishes and check behind the machine for streaks. I’ll call you over once the counter’s open and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. The queue is building, so keep the counter clear while you finish. Call me over when it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "The dishes are cleared, and I’ve wiped behind the machine and checked for streaks. The counter’s open now—please come inspect it."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked behind the machine and the counter. No streaks, and the dishes are cleared. Keep the counter open and get back to the queue—match each drink to its ticket."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕️🧾",
+      "description": "making drinks and serving customers at Hobbs Cafe (taking additional customer orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supervising the espresso counter cleanup and returning to the queue to match drinks with tickets @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, finish wiping the espresso area and clear those dishes completely. Keep the counter open, then tell me when you’re done. I’ll inspect it myself."
+        ],
+        [
+          "Maeve Millay",
+          "All right, Bernard. I’ll finish wiping the espresso area and clear the dishes, then I’ll let you know when the counter’s open."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish it properly. Check behind the machine for streaks, clear every dish, and keep the counter open. I’ll inspect when you’re done."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll check behind the machine for streaks, clear every dish, and keep the counter open. I’ll let you know when it’s ready."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll keep an eye on the queue. Finish clearing the dishes, then call me over for the inspection—don’t assume it’s ready until I’ve checked it."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll clear the dishes and check behind the machine for streaks. I’ll call you over once the counter’s open and ready for your inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. The queue is building, so keep the counter clear while you finish. Call me over when it’s ready."
+        ],
+        [
+          "Maeve Millay",
+          "The dishes are cleared, and I’ve wiped behind the machine and checked for streaks. The counter’s open now—please come inspect it."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked behind the machine and the counter. No streaks, and the dishes are cleared. Keep the counter open and get back to the queue—match each drink to its ticket."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:54:50"
+  }
+}

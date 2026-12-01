@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "🚶☕",
+      "description": "walking to Hobbs Cafe and getting ready to open (walking from home to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by checking supplies and pastry stock @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Ready for the shift? It’s a nice walk in, at least."
+        ],
+        [
+          "Maeve Millay",
+          "Morning! Yeah, it was a nice walk. I’m ready—let’s get set up for the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely. Let’s get the espresso machine warmed up and check the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll check the pastry case while the machine warms up, then we can make sure we’re stocked for opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll check the milk, cups, and syrups while the machine heats up. Let me know if we’re running low on anything in the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll take a close look and let you know if anything’s running low. The pastry case looks good so far, but I’ll double-check the labels and stock while you check the supplies."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish checking the milk, cups, and syrups, then we can do one last stock check before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish checking the labels and quantities, then we can do one last count together before opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. Once you’ve finished, let’s compare counts and make sure the front is ready for opening."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished checking the labels and quantities. The pastry case looks good, and everything’s accounted for on my end. Let’s compare counts and make sure the front is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, my supplies are all stocked too. The counts match, and the front looks ready. Let’s open up."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        27
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café for opening by checking supplies and pastry stock @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. Ready for the shift? It’s a nice walk in, at least."
+        ],
+        [
+          "Maeve Millay",
+          "Morning! Yeah, it was a nice walk. I’m ready—let’s get set up for the shift."
+        ],
+        [
+          "Dolores Abernathy",
+          "Absolutely. Let’s get the espresso machine warmed up and check the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Sounds good. I’ll check the pastry case while the machine warms up, then we can make sure we’re stocked for opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll check the milk, cups, and syrups while the machine heats up. Let me know if we’re running low on anything in the pastry case."
+        ],
+        [
+          "Maeve Millay",
+          "Will do. I’ll take a close look and let you know if anything’s running low. The pastry case looks good so far, but I’ll double-check the labels and stock while you check the supplies."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish checking the milk, cups, and syrups, then we can do one last stock check before opening."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish checking the labels and quantities, then we can do one last count together before opening."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. Once you’ve finished, let’s compare counts and make sure the front is ready for opening."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve finished checking the labels and quantities. The pastry case looks good, and everything’s accounted for on my end. Let’s compare counts and make sure the front is ready."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great, my supplies are all stocked too. The counts match, and the front looks ready. Let’s open up."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:02:40"
+  }
+}

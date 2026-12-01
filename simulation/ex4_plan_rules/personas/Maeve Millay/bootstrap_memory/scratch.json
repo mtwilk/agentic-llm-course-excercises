@@ -1,0 +1,376 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 08:29:50",
+  "curr_tile": [
+    80,
+    19
+  ],
+  "daily_plan_req": "Maeve Millay wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she walks to Johnson Park and walks through the park. She has dinner at the dorm at 8pm. She spends the evening in her room. She goes to bed at 11pm.",
+  "name": "Maeve Millay",
+  "first_name": "Maeve",
+  "last_name": "Millay",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Maeve Millay is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Maeve and Dolores are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Maeve walks in Johnson Park. She loves her walks in the park.",
+  "currently": "Maeve is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Maeve Millay wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she walks in Johnson Park. She has dinner around 8pm. She spends time in her room before going to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Maeve Millay's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 18,
+  "importance_ele_n": 49,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 7:00 am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "walk to Johnson Park from 4:00 pm to 5:00 pm",
+    "walk through Johnson Park from 5:00 pm to 7:00 pm",
+    "return to the dorm and relax from 7:00 pm to 8:00 pm",
+    "have dinner at the dorm at 8:00 pm",
+    "spend the evening in her room from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (gathering breakfast items in the dorm kitchen)",
+      5
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (preparing breakfast at the dorm kitchen counter)",
+      5
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (eating breakfast at the dorm table)",
+      20
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (rinsing breakfast dishes at the dorm sink)",
+      5
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (collecting work essentials by the dorm doorway)",
+      5
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (walking from the dorm to Hobbs Cafe)",
+      19
+    ],
+    [
+      "preparing the café for opening by checking supplies and pastry stock",
+      3
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe (walking from the dorm to Hobbs Cafe)",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (restocking cups at the Hobbs Cafe service station)",
+      1
+    ],
+    [
+      "coordinating pastry label checks, cup restocking, and counter cleaning before opening",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (restocking cups at the Hobbs Cafe service station)",
+      4
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (taking customer orders at the Hobbs Cafe register)",
+      10
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (steaming milk at the Hobbs Cafe espresso machine)",
+      8
+    ],
+    [
+      "completing café preparations for Bernard’s inspection",
+      2
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (steaming milk at the Hobbs Cafe espresso machine)",
+      2
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (pouring espresso drinks at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (handing completed drinks to customers at the Hobbs Cafe pickup counter)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (coordinating drink handoffs with Dolores at the Hobbs Cafe pickup counter)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (wiping down the Hobbs Cafe espresso counter)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers (drinking a mug of coffee in the Hobbs Cafe back room)",
+      9
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (checking the espresso machine and grinder at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (filling the Hobbs Cafe espresso machine with fresh water)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (grinding coffee beans at the Hobbs Cafe grinder)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (reviewing the drink queue with Dolores at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (taking customer orders at the Hobbs Cafe register)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (confirming drink sizes and milk choices with customers at the Hobbs Cafe register)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (pulling espresso shots at the Hobbs Cafe espresso machine)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (steaming milk at the Hobbs Cafe steam wand)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (assembling coffee drinks at the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (calling out completed drink orders at the Hobbs Cafe pickup counter)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (wiping coffee spills from the Hobbs Cafe counter)",
+      5
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe (rinsing the milk pitchers at the Hobbs Cafe sink)",
+      5
+    ],
+    [
+      "making drinks and keeping the cafe counter tidy",
+      60
+    ],
+    [
+      "serving customers alongside Dolores at Hobbs Cafe",
+      60
+    ],
+    [
+      "making coffee and assisting customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "preparing drinks and maintaining the cafe service area",
+      60
+    ],
+    [
+      "taking orders and serving customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "making drinks and helping keep Hobbs Cafe running",
+      60
+    ],
+    [
+      "walking to Johnson Park after finishing her shift",
+      60
+    ],
+    [
+      "walking through Johnson Park and enjoying the park paths",
+      60
+    ],
+    [
+      "continuing her walk through Johnson Park",
+      60
+    ],
+    [
+      "returning to the dorm and relaxing",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending a quiet evening in her room",
+      60
+    ],
+    [
+      "unwinding in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "eating breakfast and walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working as a barista at Hobbs Cafe and serving customers",
+      60
+    ],
+    [
+      "preparing coffee and taking customer orders at Hobbs Cafe",
+      60
+    ],
+    [
+      "making drinks and keeping the cafe counter tidy",
+      60
+    ],
+    [
+      "serving customers alongside Dolores at Hobbs Cafe",
+      60
+    ],
+    [
+      "making coffee and assisting customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "preparing drinks and maintaining the cafe service area",
+      60
+    ],
+    [
+      "taking orders and serving customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "making drinks and helping keep Hobbs Cafe running",
+      60
+    ],
+    [
+      "walking to Johnson Park after finishing her shift",
+      60
+    ],
+    [
+      "walking through Johnson Park and enjoying the park paths",
+      60
+    ],
+    [
+      "continuing her walk through Johnson Park",
+      60
+    ],
+    [
+      "returning to the dorm and relaxing",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "spending a quiet evening in her room",
+      60
+    ],
+    [
+      "unwinding in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Bernard Lowe",
+  "act_start_time": "February 13, 2023, 08:27:10",
+  "act_duration": 2,
+  "act_description": "completing café preparations for Bernard’s inspection",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Maeve Millay",
+    "chat with",
+    "Bernard Lowe"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Bernard Lowe",
+  "chat": [
+    [
+      "Maeve Millay",
+      "Morning, Bernard. The pastry case is stocked and the labels are accounted for. I’m steaming the milk now, and I’ll make sure the counter’s streak-free before we open."
+    ],
+    [
+      "Bernard Lowe",
+      "The labels being accounted for is the minimum, Maeve. Finish the milk, then wipe the counter properly. I’ll inspect the pastry case and check for streaks before we open."
+    ],
+    [
+      "Maeve Millay",
+      "Understood. I’ll finish the milk, then give the counter a careful wipe and let you know when it’s ready for inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Finish the milk, then wipe the counter thoroughly. Let me know when it’s ready—I’ll check every label and look for streaks before we open."
+    ],
+    [
+      "Maeve Millay",
+      "All right. I’ll finish the milk, then wipe the counter carefully and let you know when it’s ready for your inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Then finish the milk and wipe the counter. I’ll inspect it myself before we open—don’t leave anything for me to find."
+    ],
+    [
+      "Maeve Millay",
+      "Understood. I’ll finish the milk, wipe the counter carefully, and let you know when it’s ready for inspection."
+    ],
+    [
+      "Bernard Lowe",
+      "Then get on with it, Maeve. I’ll inspect the labels and counter before we open—let me know when you’re finished."
+    ],
+    [
+      "Maeve Millay",
+      "The milk’s finished, and I’ve wiped the counter carefully. It’s ready for your inspection."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Bernard Lowe": 103,
+    "Dolores Abernathy": -63
+  },
+  "chatting_end_time": "February 13, 2023, 08:30:00",
+  "act_path_set": true,
+  "planned_path": null
+}

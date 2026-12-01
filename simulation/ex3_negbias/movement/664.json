@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🧽",
+      "description": "opening Hobbs Cafe and organizing the counter for the day (wiping down the counter and work surfaces) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink prep and dining-area cleanup @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m finishing these drinks, then I’ll check the lids and napkins. Are you nearly done with the counters?"
+        ],
+        [
+          "Maeve Millay",
+          "Almost done—I’m giving this last stretch of counter a wipe, then I’ll meet you in the dining area for a quick sweep."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish checking the lids and napkins, then meet you in the dining area."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish this counter and bring the broom over. See you in the dining area in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right, I’ve finished checking the lids and napkins. I’ll meet you in the dining area now."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink prep and dining-area cleanup @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m finishing these drinks, then I’ll check the lids and napkins. Are you nearly done with the counters?"
+        ],
+        [
+          "Maeve Millay",
+          "Almost done—I’m giving this last stretch of counter a wipe, then I’ll meet you in the dining area for a quick sweep."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll finish checking the lids and napkins, then meet you in the dining area."
+        ],
+        [
+          "Maeve Millay",
+          "Great. I’ll finish this counter and bring the broom over. See you in the dining area in a minute."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right, I’ve finished checking the lids and napkins. I’ll meet you in the dining area now."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:49:40"
+  }
+}

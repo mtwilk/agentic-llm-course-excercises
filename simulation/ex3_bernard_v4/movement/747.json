@@ -1,0 +1,108 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating station duties and reporting verified counter findings while Bernard reviews the handoff log @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the station covered and finish organizing the utensils. Don’t guess about yesterday’s milk or counter—Dolores is checking them, and I’ll review the handoff log before I decide what happened. If you noticed anything yourself, report exactly what you saw."
+        ],
+        [
+          "Maeve Millay",
+          "I checked the milk: it was within date and in good condition, and I put it back in the fridge. I didn’t see what happened yesterday. Dolores noticed spots on the counter that needed another wipe; I’ll keep organizing the utensils and report once the counter check is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the milk refrigerated, finish the counter check, and report exactly what you find. Don’t speculate about yesterday; I’ll inspect the station and review the handoff log before deciding what happened."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. The milk is refrigerated. I’ll finish organizing the utensils, check the counter once Dolores has finished wiping the spots, and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the utensils and check the counter when Dolores is done. Report what you actually find—not what you think I want to hear."
+        ],
+        [
+          "Maeve Millay",
+          "Yes. I’ll finish the utensils, then check the counter after Dolores is done and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the utensils, then check the counter once Dolores is done. I’ll inspect the station and review the handoff log; report your findings when you’ve checked."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish organizing the utensils, then check the counter once Dolores is done wiping and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Get on with it. I’ll inspect the station and review the handoff log; bring me the counter findings when you’ve checked."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕️🧑‍🍳",
+      "description": "preparing the cafe and serving customers as a barista at Hobbs Cafe (preparing espresso drinks and other beverages) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating station duties and reporting verified counter findings while Bernard reviews the handoff log @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the station covered and finish organizing the utensils. Don’t guess about yesterday’s milk or counter—Dolores is checking them, and I’ll review the handoff log before I decide what happened. If you noticed anything yourself, report exactly what you saw."
+        ],
+        [
+          "Maeve Millay",
+          "I checked the milk: it was within date and in good condition, and I put it back in the fridge. I didn’t see what happened yesterday. Dolores noticed spots on the counter that needed another wipe; I’ll keep organizing the utensils and report once the counter check is complete."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the milk refrigerated, finish the counter check, and report exactly what you find. Don’t speculate about yesterday; I’ll inspect the station and review the handoff log before deciding what happened."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. The milk is refrigerated. I’ll finish organizing the utensils, check the counter once Dolores has finished wiping the spots, and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Then finish the utensils and check the counter when Dolores is done. Report what you actually find—not what you think I want to hear."
+        ],
+        [
+          "Maeve Millay",
+          "Yes. I’ll finish the utensils, then check the counter after Dolores is done and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the utensils, then check the counter once Dolores is done. I’ll inspect the station and review the handoff log; report your findings when you’ve checked."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll finish organizing the utensils, then check the counter once Dolores is done wiping and report exactly what I find."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Get on with it. I’ll inspect the station and review the handoff log; bring me the counter findings when you’ve checked."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:03:30"
+  }
+}

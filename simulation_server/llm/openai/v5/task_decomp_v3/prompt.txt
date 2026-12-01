@@ -56,6 +56,19 @@ Break down the current activity for **{{ .Persona.Name }}** into sub-tasks.
     - Do NOT include the persona name.
     - Do NOT include the word "is".
     - Do NOT include a subject or full sentence.
+7.  **Breaks:** No stretch of the same kind of work may run longer than 90 minutes without a break.
+    - If the activity is longer than 90 minutes, insert a 5-15 minute break subtask every 30-60 minutes.
+    - A break must be a genuine pause (e.g. take a breath of fresh air), not another work subtask.
+8.  **Meals:** If the time range overlaps a plausible meal time (e.g. 07:00-09:00 breakfast), include an eating or drinking subtask of at least 15 minutes inside that window.
+    - You should never schedule a meal outside a reasonable time window, but the actor can have a snack as a possible break subtask.
+9.  **Location:** Every subtask must name the place or object it concerns.
+    - For example, write down "wiping down the espresso counter", not "wiping down"; "restocking cups at the service station", not "restocking".
+10. **Specificity:** Never use vague filler such as "working", "doing tasks", "working on things", "continuing", "being productive" or "managing".
+    - The same subtask should not appear identically more than twice.
+11. **Movement:** If an actor needs to move from a space to another to complete a task, list the walking from a place to the other as a separate subtask
+12. **People:** If the surrounding schedule or the location shows that another person is in the same space, include at least one subtask in which the two interact while they work (e.g. "going over the morning orders with Dolores at the counter").
+    - This applies most strongly to a break subtask taken in a shared space: name the person and what passes between them (e.g. "chatting with Maeve over coffee in the back room").
+    - You may name other people, but never the persona themselves.
 
 ### OUTPUT FORMAT
 Return exactly one JSON object.

@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        19
+      ],
+      "pronunciato": "🍱🔥",
+      "description": "eating lunch (heating lunch) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        74,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "assigning routine counter-cleaning, supply-checking, and order-verification duties @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hello, Bernard. I’m just having my lunch before I head back to the counter. Is there anything you need me to take care of when my break is over?"
+        ],
+        [
+          "Bernard Lowe",
+          "When your break is over, wipe down the preparation counter, check the drink supplies, and make sure each order is matched to its ticket before it goes out. Keep the counter clear. I’ll inspect it shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll wipe down the preparation counter, check the drink supplies, and match each order to its ticket before it goes out. I’ll make sure the counter’s clear before you inspect it."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        20
+      ],
+      "pronunciato": "🍽️",
+      "description": "Taking a lunch break during her shift (eating lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:19:00"
+  }
+}

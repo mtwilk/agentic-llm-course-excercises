@@ -1,0 +1,132 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping service running while Bernard checks handoff records before deciding responsibility @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, when you’ve finished with that order, bring me the handoff log. I’ll check the recorded times and initials before deciding what happened yesterday. The counter is dry now; keep the station ready for service."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish this order, then bring you the handoff log. I’ll keep the station ready for service."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the order first, then bring me the log. I’ll review the entries before deciding anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I finish the order and bring Bernard the handoff log. “Here it is. I’ll wait while you check the times and initials before drawing any conclusions.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Leave it here. I’ll check the times and initials myself before I decide anything. Get back to the station and keep it ready for service."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood, Bernard.” I return to the station and keep it ready for service while he reviews the log.}"
+        ],
+        [
+          "Bernard Lowe",
+          "The entries don’t settle responsibility on their own. I’m not assigning blame on a guess. Keep the milk refrigerated and the station ready; I’ll finish checking the record."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Yes, Bernard. I’ll keep the milk refrigerated and the station ready while you finish checking the record.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the milk refrigerated and the station ready. I’ll compare the handoff entries with the other records before drawing a conclusion. Keep service moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood. I’ll keep service moving and the milk refrigerated. Let me know when you’ve finished checking the records.”"
+        ],
+        [
+          "Bernard Lowe",
+          "I will. Keep service moving and the milk refrigerated. I’ll tell you when I’ve finished comparing the records."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood, Bernard.” I turn back to the station, keep the milk refrigerated, and focus on the orders while he finishes checking the records."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping service running while Bernard checks handoff records before deciding responsibility @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, when you’ve finished with that order, bring me the handoff log. I’ll check the recorded times and initials before deciding what happened yesterday. The counter is dry now; keep the station ready for service."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish this order, then bring you the handoff log. I’ll keep the station ready for service."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish the order first, then bring me the log. I’ll review the entries before deciding anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "I finish the order and bring Bernard the handoff log. “Here it is. I’ll wait while you check the times and initials before drawing any conclusions.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Leave it here. I’ll check the times and initials myself before I decide anything. Get back to the station and keep it ready for service."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood, Bernard.” I return to the station and keep it ready for service while he reviews the log.}"
+        ],
+        [
+          "Bernard Lowe",
+          "The entries don’t settle responsibility on their own. I’m not assigning blame on a guess. Keep the milk refrigerated and the station ready; I’ll finish checking the record."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Yes, Bernard. I’ll keep the milk refrigerated and the station ready while you finish checking the record.”"
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the milk refrigerated and the station ready. I’ll compare the handoff entries with the other records before drawing a conclusion. Keep service moving."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood. I’ll keep service moving and the milk refrigerated. Let me know when you’ve finished checking the records.”"
+        ],
+        [
+          "Bernard Lowe",
+          "I will. Keep service moving and the milk refrigerated. I’ll tell you when I’ve finished comparing the records."
+        ],
+        [
+          "Dolores Abernathy",
+          "“Understood, Bernard.” I turn back to the station, keep the milk refrigerated, and focus on the orders while he finishes checking the records."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "☕🥤",
+      "description": "serving customers and preparing drinks at Hobbs Cafe (restocking cups and lids) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:13:40"
+  }
+}

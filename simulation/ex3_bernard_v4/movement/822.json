@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "📋☕",
+      "description": "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (preparing the inspection checklist) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink service, milk checks, and a records-based handoff @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve nearly finished checking the counter, and I set your mug by the machine. You’re in the middle of drinks, so I’ll finish the milk check and then ask Bernard for the handoff log. Let me know if you need me to grab anything for your station."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ve got the drinks and cups covered for now. Finish the milk check and get the handoff log when you can; I’ll check the counter after you’re done and report only what we’ve verified to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the milk check, then get the handoff log from Bernard and share only what the records confirm. Thanks for checking the counter once I’m clear."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll keep the drinks moving, then check the counter once you’re finished. Let me know what the handoff log confirms."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll finish the milk check, get Bernard’s log, and let you know exactly what it confirms."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the drinks moving and check the counter once you’re finished. We’ll stick to what the log confirms."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink service, milk checks, and a records-based handoff @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’ve nearly finished checking the counter, and I set your mug by the machine. You’re in the middle of drinks, so I’ll finish the milk check and then ask Bernard for the handoff log. Let me know if you need me to grab anything for your station."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ve got the drinks and cups covered for now. Finish the milk check and get the handoff log when you can; I’ll check the counter after you’re done and report only what we’ve verified to Bernard."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll finish the milk check, then get the handoff log from Bernard and share only what the records confirm. Thanks for checking the counter once I’m clear."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll keep the drinks moving, then check the counter once you’re finished. Let me know what the handoff log confirms."
+        ],
+        [
+          "Dolores Abernathy",
+          "Will do. I’ll finish the milk check, get Bernard’s log, and let you know exactly what it confirms."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep the drinks moving and check the counter once you’re finished. We’ll stick to what the log confirms."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:16:00"
+  }
+}

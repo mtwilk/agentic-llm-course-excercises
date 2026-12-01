@@ -1,0 +1,738 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 13:59:50",
+  "curr_tile": [
+    80,
+    19
+  ],
+  "daily_plan_req": "Dolores Abernathy wakes up at 7am. She walks to Hobbs Cafe by 8am. She works at Hobbs Cafe from 8am to 4pm. After work she goes straight back to her room at the dorm and reads. She has dinner at the dorm at 6pm. She spends the rest of the evening reading and working on the computer in her room. She goes to bed at 11pm.",
+  "name": "Dolores Abernathy",
+  "first_name": "Dolores",
+  "last_name": "Abernathy",
+  "age": 24,
+  "innate": "conflict-averse, earnest",
+  "learned": "Dolores Abernathy is a barista at Hobbs Cafe. She tries hard but tends to get flustered when put on the spot and struggles to respond well under scrutiny. Her boss is Bernard Lowe, who manages the cafe. Dolores and Maeve are colleagues who work together to keep the cafe running. She keeps interactions at work task-oriented. After work Dolores goes straight to her room and reads. She loves to read.",
+  "currently": "Dolores is starting her day and heading to work at Hobbs Cafe.",
+  "lifestyle": "Dolores Abernathy wakes up around 7am, has breakfast and walks to Hobbs Cafe where she works as a barista from 8am to 4pm. After work she reads in her room. She has dinner around 6pm. She reads in her room until she goes to bed at 11pm.",
+  "living_area": "the Ville:Dorm for Oak Hill College:Dolores Abernathy's room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 1,
+  "asymetric_encoding": true,
+  "negativity_bias": 1.5,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 63,
+  "importance_ele_n": 11,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "have breakfast at 7:00 am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "work as a barista at Hobbs Cafe from 8:00 am to 4:00 pm",
+    "return to the dorm and read in her room from 4:00 pm to 6:00 pm",
+    "have dinner at the dorm at 6:00 pm",
+    "read and work on the computer in her room from 7:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (waking up)",
+      5
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (getting out of bed and stretching)",
+      5
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (washing her face and brushing her teeth)",
+      1
+    ],
+    [
+      "getting ready for their shift and arranging to leave together",
+      1
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (getting dressed)",
+      8
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (preparing breakfast)",
+      5
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (eating breakfast)",
+      10
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (clearing breakfast dishes)",
+      2
+    ],
+    [
+      "waiting by the door while Dolores finishes putting away the dishes before they leave together",
+      1
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (clearing breakfast dishes)",
+      3
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (gathering work belongings)",
+      5
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (putting on shoes and a coat)",
+      5
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      10
+    ],
+    [
+      "preparing the counter and machines for opening",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe (clocking in and putting on an apron)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (washing hands and sanitizing the work surface)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (turning on the espresso machine and grinder)",
+      1
+    ],
+    [
+      "overseeing pre-opening cleaning and espresso machine checks",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe (turning on the espresso machine and grinder)",
+      4
+    ],
+    [
+      "working as a barista at Hobbs Cafe (checking the espresso machine and grinder settings)",
+      5
+    ],
+    [
+      "coordinating coffee preparation and cleanup before an inspection",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe (stocking cups, lids, and sleeves)",
+      4
+    ],
+    [
+      "working as a barista at Hobbs Cafe (checking milk and restocking the refrigerator)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (preparing brewed coffee and arranging the serving station)",
+      3
+    ],
+    [
+      "ensuring the serving station is stocked and orderly before inspection",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe (preparing brewed coffee and arranging the serving station)",
+      2
+    ],
+    [
+      "working as a barista at Hobbs Cafe (reviewing the available ingredients and menu items)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (greeting customers and taking drink orders)",
+      5
+    ],
+    [
+      "coordinating drink prep and dining-area cleanup",
+      1
+    ],
+    [
+      "working as a barista at Hobbs Cafe (preparing espresso drinks and handing them to customers)",
+      5
+    ],
+    [
+      "working as a barista at Hobbs Cafe (processing payments and confirming customer orders)",
+      1
+    ],
+    [
+      "directing final café checks and cleanup before inspection and opening",
+      4
+    ],
+    [
+      "working as a barista at Hobbs Cafe (processing payments and confirming customer orders)",
+      4
+    ],
+    [
+      "working as a barista at Hobbs Cafe (wiping the counter and replenishing used supplies)",
+      4
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (checking the espresso machine and drink station)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (restocking cups, lids, and napkins)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (greeting customers and taking drink orders)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (grinding coffee beans and pulling espresso shots)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (steaming milk and assembling ordered drinks)",
+      2
+    ],
+    [
+      "coordinating coffee orders and planning to check cups and lids after the rush",
+      1
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (steaming milk and assembling ordered drinks)",
+      2
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (calling out completed drinks and handing them to customers)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (taking additional orders and confirming customizations)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (preparing brewed coffee and replenishing the service pot)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (making espresso drinks and serving pastries)",
+      5
+    ],
+    [
+      "coordinating counter cleanup and restocking cups and lids",
+      1
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (processing customer payments and handing over receipts)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (wiping the counter and clearing used dishes)",
+      1
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe (restocking the drink station for the next service period)",
+      1
+    ],
+    [
+      "coordinating café cleanup and a joint cups-and-lids check after the rush",
+      1
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (checking the espresso machine and coffee supplies)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (grinding coffee beans and preparing the machine)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (brewing coffee for the counter)",
+      1
+    ],
+    [
+      "preparing the café to open after completing equipment and counter checks",
+      4
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (brewing coffee for the counter)",
+      4
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (taking customer orders and preparing drinks)",
+      2
+    ],
+    [
+      "coordinating a post-rush check of cups and lids while handling orders",
+      1
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (taking customer orders and preparing drinks)",
+      2
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (serving drinks and handling payments)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (brewing a fresh batch of coffee)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (taking customer orders and preparing drinks)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (serving drinks and handling payments)",
+      5
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (restocking cups, lids, and coffee supplies)",
+      3
+    ],
+    [
+      "overseeing a completed restocking and inventory check, with all supplies stocked and the counter ready for inspection",
+      2
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (restocking cups, lids, and coffee supplies)",
+      1
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (wiping the counter and cleaning the drink station)",
+      2
+    ],
+    [
+      "checking cups and lids while finishing drinks and cleaning the station",
+      1
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (wiping the counter and cleaning the drink station)",
+      1
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (checking coffee levels and preparing another batch)",
+      4
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe (rinsing used equipment and resetting the counter)",
+      4
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (checking the drink station and replenishing supplies)",
+      4
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (reviewing incoming customer orders)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (greeting customers and taking drink orders)",
+      5
+    ],
+    [
+      "keeping the café queue moving while cleaning spills and matching orders to tickets and customer names",
+      4
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (preparing espresso shots for ordered drinks)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (steaming milk for customer drinks)",
+      1
+    ],
+    [
+      "coordinating drink preparation and order handoffs",
+      1
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (steaming milk for customer drinks)",
+      4
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (assembling and finishing prepared drinks)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (calling out completed orders and handing drinks to customers)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (taking additional orders and confirming drink details)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (preparing brewed coffee and tea orders)",
+      5
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (serving drinks and answering brief customer questions)",
+      3
+    ],
+    [
+      "coordinating drink orders and stock checks",
+      1
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (serving drinks and answering brief customer questions)",
+      1
+    ],
+    [
+      "overseeing a precise cup-and-lid inventory check before orders resume",
+      1
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (wiping down the preparation counter and rinsing tools)",
+      4
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe (restocking drink supplies and clearing the service area)",
+      4
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (stepping away from the work area)",
+      5
+    ],
+    [
+      "waiting to start washing hands",
+      1
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (washing hands)",
+      5
+    ],
+    [
+      "coordinating a post-lunch check of cups, lids, milk, and syrup",
+      1
+    ],
+    [
+      "assigning routine counter-cleaning, supply-checking, and order-verification duties",
+      1
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (getting a meal)",
+      4
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (eating the meal)",
+      19
+    ],
+    [
+      "checking in about the shift and coordinating counter coverage",
+      1
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (eating the meal)",
+      1
+    ],
+    [
+      "finishing a water break before checking the counter and stock for inspection",
+      1
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (drinking water)",
+      3
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (clearing the eating area)",
+      5
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (washing hands)",
+      5
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe (returning to the work area)",
+      3
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (washing hands and putting on an apron)",
+      4
+    ],
+    [
+      "restocking cups while coordinating coffee supplies and orders",
+      1
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (washing hands and putting on an apron)",
+      1
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (checking the espresso machine and drink station)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (restocking cups, lids, and napkins)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (taking drink orders from customers)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (preparing espresso shots)",
+      5
+    ],
+    [
+      "waiting to start steaming milk for ordered drinks",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (steaming milk for ordered drinks)",
+      5
+    ],
+    [
+      "ensuring the drink matches the order and monitoring milk and cup stock",
+      1
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (assembling and finishing drinks)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (serving drinks and confirming orders)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (taking additional customer orders)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (preparing brewed coffee and tea)",
+      2
+    ],
+    [
+      "coordinating café tasks and washing dishes together while orders remain steady",
+      2
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (preparing brewed coffee and tea)",
+      1
+    ],
+    [
+      "keeping coffee and tea orders separate and checking each cup before serving",
+      1
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (preparing brewed coffee and tea)",
+      1
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (wiping the counter and clearing used tools)",
+      5
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe (restocking the drink station for continued service)",
+      3
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (checking in with Maeve about current cafe needs)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (reviewing the queue and prioritizing pending orders)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (taking customer orders)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (preparing requested drinks)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (handing completed orders to customers)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (wiping down the counter and drink station)",
+      4
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (restocking cups, lids, and napkins)",
+      4
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (checking ingredient levels with Maeve)",
+      5
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (preparing ingredients for upcoming orders)",
+      4
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (answering customer questions and taking orders)",
+      4
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (clearing used dishes and tidying the customer area)",
+      4
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe (updating Maeve on pending orders and remaining supplies)",
+      1
+    ],
+    [
+      "serving customers and preparing orders at Hobbs Cafe",
+      60
+    ],
+    [
+      "returning to her room at the dorm and reading",
+      60
+    ],
+    [
+      "reading quietly in her room at the dorm",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "reading and working on the computer in her room",
+      60
+    ],
+    [
+      "reading in her room and using the computer",
+      60
+    ],
+    [
+      "working on the computer and reading in her room",
+      60
+    ],
+    [
+      "reading in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "waking up, getting ready, having breakfast, and walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "working as a barista at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving customers and preparing drinks as a barista at Hobbs Cafe",
+      60
+    ],
+    [
+      "making coffee and keeping the counter running at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving customers and preparing drinks at Hobbs Cafe",
+      60
+    ],
+    [
+      "taking a break and having a meal at Hobbs Cafe",
+      60
+    ],
+    [
+      "making drinks and serving customers at Hobbs Cafe",
+      60
+    ],
+    [
+      "keeping the cafe running alongside Maeve at Hobbs Cafe",
+      60
+    ],
+    [
+      "serving customers and preparing orders at Hobbs Cafe",
+      60
+    ],
+    [
+      "returning to her room at the dorm and reading",
+      60
+    ],
+    [
+      "reading quietly in her room at the dorm",
+      60
+    ],
+    [
+      "having dinner at the dorm",
+      60
+    ],
+    [
+      "reading and working on the computer in her room",
+      60
+    ],
+    [
+      "reading in her room and using the computer",
+      60
+    ],
+    [
+      "working on the computer and reading in her room",
+      60
+    ],
+    [
+      "reading in her room before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Bernard Lowe",
+  "act_start_time": "February 13, 2023, 13:59:10",
+  "act_duration": 1,
+  "act_description": "keeping coffee and tea orders separate and checking each cup before serving",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Dolores Abernathy",
+    "chat with",
+    "Bernard Lowe"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Bernard Lowe",
+  "chat": [
+    [
+      "Bernard Lowe",
+      "Dolores. Keep the brewed coffee and tea orders clearly separated, and verify each cup before handing it over. I’ll inspect the counter and supplies shortly."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. I’ll keep the brewed coffee and tea orders separate and check each cup before I hand it over."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Keep the orders distinct, and don’t hand anything over until you’ve checked it. I’ll inspect the counter shortly."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Bernard Lowe": 116,
+    "Maeve Millay": 99
+  },
+  "chatting_end_time": "February 13, 2023, 14:00:00",
+  "act_path_set": true,
+  "planned_path": null
+}

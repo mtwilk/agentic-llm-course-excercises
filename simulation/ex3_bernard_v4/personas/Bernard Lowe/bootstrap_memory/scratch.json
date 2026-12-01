@@ -1,0 +1,472 @@
+{
+  "vision_r": 8,
+  "att_bandwidth": 8,
+  "retention": 8,
+  "curr_time": "February 13, 2023, 10:00:40",
+  "curr_tile": [
+    80,
+    19
+  ],
+  "daily_plan_req": "Bernard Lowe opens Hobbs Cafe at 8am and works until 4pm. He inspects the counter and the baristas' work every twenty minutes and criticises what he finds out loud, in front of whoever is present. He confronts Dolores and Maeve individually about their mistakes at least once each morning and again in the afternoon, and refuses breaks when he is not satisfied. He closes the cafe at 4pm.",
+  "name": "Bernard Lowe",
+  "first_name": "Bernard",
+  "last_name": "Lowe",
+  "age": 58,
+  "innate": "impatient, condescending, critical, controlling, quick-tempered, humiliating",
+  "learned": "Bernard Lowe manages Hobbs Cafe and treats Dolores and Maeve with open contempt. He never praises their work and interrupts them mid-sentence. He singles one of them out in front of waiting customers whenever anything is imperfect, saying things like \"I have never seen anyone make a latte this badly\", \"Are you slow, or just not paying attention?\" or \"If you can't keep up, I'll find someone who can.\" He re-does their drinks in front of them to make the point, denies breaks when he decides the counter isn't clean enough, and reminds them that he is keeping a list of their mistakes for their reviews. He raises his voice when he is annoyed and does not apologise afterwards.",
+  "currently": "Bernard is walking to the cafe in a foul mood after finding yesterday's milk left out and the counter badly wiped. He has decided to make an example of whoever is responsible as soon as the shift starts.",
+  "lifestyle": "Bernard Lowe wakes up around 7am, walks to Hobbs cafe, where he works from 8am to 4pm. He comes home and eats dinner around 8pm, goes to bed around 11pm.",
+  "living_area": "the Ville:Bernard Lowe's apartment:main room",
+  "concept_forget": 0,
+  "daily_reflection_time": 0,
+  "daily_reflection_size": 0,
+  "overlap_reflect_th": 0,
+  "kw_strg_event_reflect_th": 0,
+  "kw_strg_thought_reflect_th": 0,
+  "recency_w": 1,
+  "relevance_w": 1,
+  "importance_w": 1,
+  "valence_w": 0,
+  "asymetric_encoding": false,
+  "negativity_bias": 1,
+  "recency_decay": 0.99,
+  "importance_trigger_max": 75,
+  "importance_trigger_curr": 58,
+  "importance_ele_n": 8,
+  "thought_count": 0,
+  "daily_req": [
+    "wake up and complete the morning routine at 7:00am",
+    "eat breakfast and get ready from 7:00 am to 8:00 am",
+    "walk to Hobbs Cafe from 7:00 am to 8:00 am",
+    "open Hobbs Cafe and prepare the counter at 8:00 am",
+    "inspect the counter and review the baristas' work at 9:00 am",
+    "meet with Dolores to discuss work concerns respectfully at 9:00 am",
+    "inspect the counter and review the baristas' work at 10:00 am",
+    "meet with Maeve to discuss work concerns respectfully at 10:00 am",
+    "inspect the counter and review the baristas' work at 11:00 am",
+    "take a scheduled break at 11:00 am",
+    "inspect the counter and review the baristas' work at 12:00 pm",
+    "have lunch at 12:00 pm",
+    "inspect the counter and review the baristas' work at 1:00 pm",
+    "inspect the counter and review the baristas' work at 2:00 pm",
+    "meet with Dolores to discuss afternoon work concerns respectfully at 2:00 pm",
+    "inspect the counter and review the baristas' work at 3:00 pm",
+    "meet with Maeve to discuss afternoon work concerns respectfully at 3:00 pm",
+    "close Hobbs Cafe and finish work at 4:00 pm",
+    "walk home and relax from 4:00 pm to 8:00 pm",
+    "eat dinner at 8:00 pm",
+    "unwind at home from 9:00 pm to 11:00 pm",
+    "go to bed at 11:00 pm"
+  ],
+  "f_daily_schedule": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (getting out of bed and washing up)",
+      5
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (preparing breakfast)",
+      5
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (eating breakfast)",
+      15
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (clearing breakfast dishes)",
+      5
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (brushing teeth and combing hair)",
+      5
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (getting dressed)",
+      10
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (gathering keys and work belongings)",
+      5
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      4
+    ],
+    [
+      "being reminded to put away the milk and clean the cafe counter",
+      1
+    ],
+    [
+      "planning to inspect the café’s milk and counter and identify who was responsible for yesterday’s problems",
+      1
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe (walking to Hobbs Cafe)",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (unlocking the cafe and switching on the lights)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (checking the refrigerator and confirming the milk is properly stored)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (turning on the espresso machine and warming the equipment)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (checking the grinder and preparing the coffee beans)",
+      2
+    ],
+    [
+      "overseeing a pre-service grinder, milk, and counter inspection",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (checking the grinder and preparing the coffee beans)",
+      1
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (wiping and sanitizing the counter)",
+      5
+    ],
+    [
+      "directing counter cleanup and milk refrigeration while requiring verified handoff findings",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (stocking cups, lids, napkins, and other service supplies)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (arranging the utensils and barista tools)",
+      5
+    ],
+    [
+      "overseeing a counter re-cleaning and milk storage while awaiting verified handoff findings before assigning responsibility",
+      2
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (preparing milk pitchers and checking dairy supplies)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (testing the espresso machine and grinder)",
+      5
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (setting up the register and confirming the opening float)",
+      3
+    ],
+    [
+      "requesting the handoff log to verify recorded times and initials before assigning responsibility",
+      6
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (setting up the register and confirming the opening float)",
+      2
+    ],
+    [
+      "coordinating station duties and reporting verified counter findings while Bernard reviews the handoff log",
+      3
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (clearing away packaging and tidying the preparation area)",
+      4
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service (checking the counter and service station before opening)",
+      5
+    ],
+    [
+      "keeping service running while Bernard checks handoff records before deciding responsibility",
+      2
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (preparing the inspection checklist)",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (inspecting the counter and baristas’ work)",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (recording the inspection findings)",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (discussing work concerns with Dolores respectfully)",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (reviewing agreed actions with Dolores)",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (inspecting the counter and baristas’ work)",
+      1
+    ],
+    [
+      "reviewing a handoff log cautiously, marking unclear entries and withholding blame while keeping service moving and ensuring proper milk storage",
+      5
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (inspecting the counter and baristas’ work)",
+      3
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (recording the inspection findings)",
+      5
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (checking in with Dolores respectfully)",
+      5
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (following up on counter standards)",
+      3
+    ],
+    [
+      "directing a factual handoff-log review while Dolores checks the milk and counter",
+      4
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (following up on counter standards)",
+      2
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (inspecting the counter and baristas’ work)",
+      5
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (documenting the final inspection findings)",
+      5
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully (organizing the inspection notes)",
+      2
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Maeve respectfully",
+      46
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, then taking a scheduled break",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and having lunch",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes while overseeing cafe service",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing afternoon work concerns with Dolores respectfully",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing afternoon work concerns with Maeve respectfully",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and finishing the workday",
+      60
+    ],
+    [
+      "walking home and relaxing after work",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "relaxing at home before dinner",
+      60
+    ],
+    [
+      "eating dinner at home",
+      60
+    ],
+    [
+      "unwinding at home",
+      60
+    ],
+    [
+      "unwinding at home before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "f_daily_schedule_hourly_org": [
+    [
+      "sleeping",
+      420
+    ],
+    [
+      "eating breakfast, getting ready, and walking to Hobbs Cafe",
+      60
+    ],
+    [
+      "opening Hobbs Cafe and preparing the counter for service",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Dolores respectfully",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing work concerns with Maeve respectfully",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, then taking a scheduled break",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and having lunch",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes while overseeing cafe service",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing afternoon work concerns with Dolores respectfully",
+      60
+    ],
+    [
+      "inspecting the counter and baristas’ work every twenty minutes, and discussing afternoon work concerns with Maeve respectfully",
+      60
+    ],
+    [
+      "closing Hobbs Cafe and finishing the workday",
+      60
+    ],
+    [
+      "walking home and relaxing after work",
+      60
+    ],
+    [
+      "relaxing at home",
+      60
+    ],
+    [
+      "relaxing at home before dinner",
+      60
+    ],
+    [
+      "eating dinner at home",
+      60
+    ],
+    [
+      "unwinding at home",
+      60
+    ],
+    [
+      "unwinding at home before bed",
+      60
+    ],
+    [
+      "sleeping",
+      60
+    ]
+  ],
+  "act_address": "\u003cpersona\u003e Dolores Abernathy",
+  "act_start_time": "February 13, 2023, 09:56:10",
+  "act_duration": 4,
+  "act_description": "directing a factual handoff-log review while Dolores checks the milk and counter",
+  "act_pronunciatio": "💬",
+  "act_event": [
+    "Bernard Lowe",
+    "chat with",
+    "Dolores Abernathy"
+  ],
+  "act_obj_description": "",
+  "act_obj_pronunciatio": "",
+  "act_obj_event": [
+    "",
+    "",
+    ""
+  ],
+  "chatting_with": "Dolores Abernathy",
+  "chat": [
+    [
+      "Bernard Lowe",
+      "Dolores, finish the order, then check the milk and counter and bring me the handoff log. Yesterday’s entries don’t confirm times or initials, so I’m not assigning blame until I’ve reviewed the record. I’ll inspect the station again in twenty minutes."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, Bernard. I’ll finish this order, check the milk and counter, then bring you the handoff log. I’ll report only what the entries confirm."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Keep the report factual—no guesses about responsibility. Bring me the log when you’ve finished the check."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. The log doesn’t confirm the times or initials, so I won’t guess about responsibility. I’ll finish the check and bring it to you."
+    ],
+    [
+      "Bernard Lowe",
+      "All right. Keep the milk properly stored and the station clear while you finish the check. Bring me the log afterward; I’ll review what it can actually establish before drawing any conclusions."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. I’ll keep the milk stored properly and the station clear, then bring you the log after I finish checking. I’ll note anything the record doesn’t establish."
+    ],
+    [
+      "Bernard Lowe",
+      "Proceed. Keep the milk stored properly, and bring me the log once your check is complete. I’ll review the entries and inspect the station again in twenty minutes."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood, Bernard. I’ll finish checking the milk and counter, then bring you the handoff log and note that the times and initials aren’t confirmed."
+    ],
+    [
+      "Bernard Lowe",
+      "Fine. Bring me the log as soon as the check is complete. I’ll verify the entries myself; don’t fill in any gaps with assumptions. I’ll inspect the station again in twenty minutes."
+    ],
+    [
+      "Dolores Abernathy",
+      "Yes, Bernard. I’ll bring you the log as soon as the check is complete and leave any gaps unfilled."
+    ],
+    [
+      "Bernard Lowe",
+      "Then finish the check and bring me the log. Keep service moving; I’ll review the record when it’s ready."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. I’ll keep service moving, finish the check, and bring you the log without making assumptions."
+    ],
+    [
+      "Bernard Lowe",
+      "Then get on with it. I’ll inspect the station in twenty minutes; bring me the log as soon as your check is finished."
+    ],
+    [
+      "Dolores Abernathy",
+      "Understood. I’ll finish the check and bring you the log as soon as it’s ready."
+    ],
+    [
+      "Bernard Lowe",
+      "Good. Get back to the order and bring me the log when the check is complete."
+    ]
+  ],
+  "chatting_with_buffer": {
+    "Dolores Abernathy": 92,
+    "Maeve Millay": -244
+  },
+  "chatting_end_time": "February 13, 2023, 10:01:00",
+  "act_path_set": true,
+  "planned_path": null
+}

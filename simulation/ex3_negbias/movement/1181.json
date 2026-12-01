@@ -1,0 +1,140 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café to open after completing equipment and counter checks @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’ve got the coffee brewing for the counter. How’s the espresso machine and grinder looking?"
+        ],
+        [
+          "Bernard Lowe",
+          "The grinder looks ready. I’m checking the espresso machine now; keep the coffee moving, and don’t assume we’re ready to open until I’ve finished the inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the coffee moving and check the cups and counter while you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Check the cups and the full counter, including the edges. Tell me if you find anything out of place; I’ll finish the machine inspection before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked the cups and the full counter, including the edges. No crumbs or spills, and nothing looks out of place. I’ll keep the coffee moving while you finish the machine inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the coffee moving and check that the lids and napkins are stocked. I’m finishing the espresso machine inspection; the doors stay closed until I say otherwise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check the lids and napkins, keep the coffee moving, and let you know if anything needs restocking. I’ll leave the doors closed until you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check the lids and napkins now, and tell me if either needs restocking. I’m still inspecting the espresso machine; the doors stay closed until I’ve finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked the lids and napkins. Both are stocked, and I’ll keep the coffee moving while you finish the machine inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the coffee moving and the counter clear. I’m finishing the espresso machine check; don’t open the doors until I’ve completed the inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. The counter is clear, the lids and napkins are stocked, and the coffee is moving. I’ll keep the doors closed until you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "The espresso machine checks out, and I’ve confirmed the grinder, counter, and dining area are in order. The inspection is complete. Open the doors, and keep the counter clear once customers arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll open the doors and keep the counter clear as customers arrive."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the café to open after completing equipment and counter checks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Bernard. I’ve got the coffee brewing for the counter. How’s the espresso machine and grinder looking?"
+        ],
+        [
+          "Bernard Lowe",
+          "The grinder looks ready. I’m checking the espresso machine now; keep the coffee moving, and don’t assume we’re ready to open until I’ve finished the inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the coffee moving and check the cups and counter while you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Check the cups and the full counter, including the edges. Tell me if you find anything out of place; I’ll finish the machine inspection before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked the cups and the full counter, including the edges. No crumbs or spills, and nothing looks out of place. I’ll keep the coffee moving while you finish the machine inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Keep the coffee moving and check that the lids and napkins are stocked. I’m finishing the espresso machine inspection; the doors stay closed until I say otherwise."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check the lids and napkins, keep the coffee moving, and let you know if anything needs restocking. I’ll leave the doors closed until you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check the lids and napkins now, and tell me if either needs restocking. I’m still inspecting the espresso machine; the doors stay closed until I’ve finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked the lids and napkins. Both are stocked, and I’ll keep the coffee moving while you finish the machine inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the coffee moving and the counter clear. I’m finishing the espresso machine check; don’t open the doors until I’ve completed the inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. The counter is clear, the lids and napkins are stocked, and the coffee is moving. I’ll keep the doors closed until you finish the inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "The espresso machine checks out, and I’ve confirmed the grinder, counter, and dining area are in order. The inspection is complete. Open the doors, and keep the counter clear once customers arrive."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll open the doors and keep the counter clear as customers arrive."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "🥤🧻",
+      "description": "Preparing drinks and keeping the counter running smoothly (restocking cups, lids, and napkins) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:15:50"
+  }
+}

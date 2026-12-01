@@ -1,0 +1,51 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        25
+      ],
+      "pronunciato": "🍽️",
+      "description": "eating lunch (eating lunch) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        21
+      ],
+      "pronunciato": "💬",
+      "description": "checking in about the shift and coordinating counter coverage @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Hi, Maeve. How’s your break going? I’ve just sat down to eat—how’s the shift been so far?"
+        ],
+        [
+          "Maeve Millay",
+          "Hi. It’s been steady, a little busy, but manageable. I’ve been keeping the orders straight. Glad you got a chance to eat—how’s your meal?"
+        ],
+        [
+          "Dolores Abernathy",
+          "It’s good, thanks—just what I needed. Glad the orders are staying manageable. I’ll check the cup and lid stock when I’m back on the floor; let me know if there’s anything else you need covered."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, that’d be helpful. I’ll keep the orders moving and an eye on the counter until you’re back."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        74,
+        21
+      ],
+      "pronunciato": "🍱💧",
+      "description": "Taking a lunch break during her shift (drinking water) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:43:30"
+  }
+}

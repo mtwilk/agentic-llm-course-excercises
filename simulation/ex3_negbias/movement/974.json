@@ -1,0 +1,92 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supervising careful drink service and order checks @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the drinks moving and confirm each order before it leaves the counter. Don’t let the queue get ahead of you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll keep the drinks moving and confirm each order before handing it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the counter clear, and check the name and order before every drink goes out. I’ll be watching the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll keep the counter clear and check each name and order before handing a drink over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep your attention on the orders, Maeve. If anything is unclear, ask before you send the wrong drink across the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the name and order before each drink goes out, and I’ll ask if anything’s unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. Keep the orders moving and don’t make me correct you in front of the customers."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕🧾",
+      "description": "serving customers and preparing drinks as a barista at Hobbs Cafe (taking additional orders and confirming customizations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "supervising careful drink service and order checks @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve, keep the drinks moving and confirm each order before it leaves the counter. Don’t let the queue get ahead of you."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll keep the drinks moving and confirm each order before handing it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the counter clear, and check the name and order before every drink goes out. I’ll be watching the queue."
+        ],
+        [
+          "Maeve Millay",
+          "Understood, Bernard. I’ll keep the counter clear and check each name and order before handing a drink over."
+        ],
+        [
+          "Bernard Lowe",
+          "Then keep your attention on the orders, Maeve. If anything is unclear, ask before you send the wrong drink across the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Yes, Bernard. I’ll check the name and order before each drink goes out, and I’ll ask if anything’s unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "See that you do. Keep the orders moving and don’t make me correct you in front of the customers."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:41:20"
+  }
+}

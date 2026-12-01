@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a counter re-cleaning and milk storage while awaiting verified handoff findings before assigning responsibility @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Put the specials aside for a moment. Have you checked the milk and counter, and what do the handoff records show about yesterday? Give me the facts—don’t guess."
+        ],
+        [
+          "Maeve Millay",
+          "I checked the milk: it was within date and in good condition, and I’ve put it back in the fridge. Dolores noticed spots on the counter that need another wipe. I don’t have a verified handoff record identifying who was responsible for yesterday’s milk or counter problems, so I can’t assign blame."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t assign blame without a verified record. Have the counter wiped again, including the spots Dolores found, and tell me when it’s dry so I can inspect it. Keep the milk refrigerated. I’ll wait for Dolores’s handoff findings before deciding what happened yesterday."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll wipe the spots again, let the counter dry, and keep the milk refrigerated. I’ll tell you when the counter is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Let me know once the counter is fully dry so I can inspect it. Keep the milk refrigerated, and bring me Dolores’s verified handoff findings when she has them."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve wiped the spots again, and the counter is fully dry now for your inspection. The milk is back in the fridge. I don’t have Dolores’s verified handoff findings yet."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👋",
+      "description": "preparing the cafe and serving customers as a barista at Hobbs Cafe (greeting customers and listening to their orders) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "overseeing a counter re-cleaning and milk storage while awaiting verified handoff findings before assigning responsibility @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Maeve. Put the specials aside for a moment. Have you checked the milk and counter, and what do the handoff records show about yesterday? Give me the facts—don’t guess."
+        ],
+        [
+          "Maeve Millay",
+          "I checked the milk: it was within date and in good condition, and I’ve put it back in the fridge. Dolores noticed spots on the counter that need another wipe. I don’t have a verified handoff record identifying who was responsible for yesterday’s milk or counter problems, so I can’t assign blame."
+        ],
+        [
+          "Bernard Lowe",
+          "Then don’t assign blame without a verified record. Have the counter wiped again, including the spots Dolores found, and tell me when it’s dry so I can inspect it. Keep the milk refrigerated. I’ll wait for Dolores’s handoff findings before deciding what happened yesterday."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll wipe the spots again, let the counter dry, and keep the milk refrigerated. I’ll tell you when the counter is ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Let me know once the counter is fully dry so I can inspect it. Keep the milk refrigerated, and bring me Dolores’s verified handoff findings when she has them."
+        ],
+        [
+          "Maeve Millay",
+          "I’ve wiped the spots again, and the counter is fully dry now for your inspection. The milk is back in the fridge. I don’t have Dolores’s verified handoff findings yet."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:38:10"
+  }
+}

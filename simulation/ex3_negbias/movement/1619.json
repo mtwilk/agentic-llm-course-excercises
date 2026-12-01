@@ -1,0 +1,68 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👀",
+      "description": "inspecting the counter and overseeing the baristas during the morning rush (checking the register area and pickup station) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink preparation and order handoffs @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I’ll take the next couple of orders and check the counter while you finish those drinks, Dolores. Let me know if you need anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish these drinks and match each one to its ticket and name before handoff. I’ll let you know if anything’s unclear."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll keep the orders moving and the counter clear—just call me if anything’s unclear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll call if anything’s unclear. These drinks are nearly ready, and I’ll check each ticket before handing them over."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating drink preparation and order handoffs @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "I’ll take the next couple of orders and check the counter while you finish those drinks, Dolores. Let me know if you need anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll finish these drinks and match each one to its ticket and name before handoff. I’ll let you know if anything’s unclear."
+        ],
+        [
+          "Maeve Millay",
+          "All right. I’ll keep the orders moving and the counter clear—just call me if anything’s unclear."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks, Maeve. I’ll call if anything’s unclear. These drinks are nearly ready, and I’ll check each ticket before handing them over."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 11:28:50"
+  }
+}

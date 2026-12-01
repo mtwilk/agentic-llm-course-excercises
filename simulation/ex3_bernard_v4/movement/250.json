@@ -1,0 +1,52 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        76,
+        14
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "eating breakfast, getting ready, and walking to Hobbs Cafe (getting dressed) @ the Ville:Bernard Lowe's apartment:main room:closet",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "checking whether the toaster is free while preparing a mug @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Are you all set with the toaster? I can wait another minute if you need it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, it’s done—go ahead. I’ve got your mug ready."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        120,
+        45
+      ],
+      "pronunciato": "💬",
+      "description": "checking whether the toaster is free while preparing a mug @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Are you all set with the toaster? I can wait another minute if you need it."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, it’s done—go ahead. I’ve got your mug ready."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:40:40"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping coffee and tea orders separate and checking each cup before serving @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Keep the brewed coffee and tea orders clearly separated, and verify each cup before handing it over. I’ll inspect the counter and supplies shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the brewed coffee and tea orders separate and check each cup before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the orders distinct, and don’t hand anything over until you’ve checked it. I’ll inspect the counter shortly."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "keeping coffee and tea orders separate and checking each cup before serving @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Keep the brewed coffee and tea orders clearly separated, and verify each cup before handing it over. I’ll inspect the counter and supplies shortly."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the brewed coffee and tea orders separate and check each cup before I hand it over."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Keep the orders distinct, and don’t hand anything over until you’ve checked it. I’ll inspect the counter shortly."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "☕️🧽",
+      "description": "Making coffee and serving customers at Hobbs Cafe (wiping the espresso area and clearing used dishes) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:59:40"
+  }
+}

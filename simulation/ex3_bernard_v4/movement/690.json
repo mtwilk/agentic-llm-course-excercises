@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "requesting the handoff log to verify recorded times and initials before assigning responsibility @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Put the order on hold for a moment. What did you find with the milk and counter—and have you checked the handoff records yet? I want facts before anyone starts making excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "The milk had been left out, and I found a few spots on the counter that needed another wipe. I’ve put the milk back in the refrigerator and re-cleaned those spots. I haven’t checked the handoff records yet, so I can’t say who was responsible until I verify them."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check the handoff records now, Dolores. Don’t guess, and don’t leave the station unattended—Maeve can cover while you verify. I’ll inspect the counter myself. Bring me the times and initials, not another vague explanation."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Maeve, could you cover the station while I check the handoff records? I’ll bring you the times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Maeve can cover the station. Check the records and bring me the exact times and initials as soon as you have them. I’ll inspect the counter now—don’t come back with guesses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the handoff log now and bring you the exact times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go check it. I’ll inspect the counter and keep the station covered. Bring me the recorded times and initials when you’ve verified them; until then, no assumptions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m checking the handoff log now and will bring you the recorded times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. I’ll inspect the counter and confirm the milk is stored properly. Keep Maeve on the station, and bring me the recorded times and initials once you’ve checked the log. I’ll make no decision about responsibility until I’ve seen them."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. Maeve has the station. I’ll check the handoff entries now and bring you the exact times and initials recorded—nothing beyond what the log confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "Proceed. I’ll verify the milk and counter while you review the log. Bring me the entries exactly as recorded; we’ll compare them before deciding what happened."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll check the log against the handoff entries and bring you only the times and initials it actually records."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked the milk and the counter; both are in order now. Bring me the handoff entries when you’ve verified them. I’ll decide what happened from the record, not speculation."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m checking the log now, Bernard. I don’t have verified times or initials to report yet, so I won’t guess. I’ll bring you the entries exactly as they’re recorded once I’ve confirmed them."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish checking the handoff log and bring me whatever entries it actually contains. If the times or initials are missing, report that plainly—don’t fill in gaps. Keep Maeve on the station while you check; I won’t assign responsibility until I’ve reviewed the record."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m ready to report what the log confirms, Bernard, but I don’t have its entries here to verify. I won’t invent times or initials. Could you bring me the handoff log?"
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "requesting the handoff log to verify recorded times and initials before assigning responsibility @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. Put the order on hold for a moment. What did you find with the milk and counter—and have you checked the handoff records yet? I want facts before anyone starts making excuses."
+        ],
+        [
+          "Dolores Abernathy",
+          "The milk had been left out, and I found a few spots on the counter that needed another wipe. I’ve put the milk back in the refrigerator and re-cleaned those spots. I haven’t checked the handoff records yet, so I can’t say who was responsible until I verify them."
+        ],
+        [
+          "Bernard Lowe",
+          "Then check the handoff records now, Dolores. Don’t guess, and don’t leave the station unattended—Maeve can cover while you verify. I’ll inspect the counter myself. Bring me the times and initials, not another vague explanation."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. Maeve, could you cover the station while I check the handoff records? I’ll bring you the times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Maeve can cover the station. Check the records and bring me the exact times and initials as soon as you have them. I’ll inspect the counter now—don’t come back with guesses."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check the handoff log now and bring you the exact times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Then go check it. I’ll inspect the counter and keep the station covered. Bring me the recorded times and initials when you’ve verified them; until then, no assumptions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’m checking the handoff log now and will bring you the recorded times and initials once I’ve verified them."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. I’ll inspect the counter and confirm the milk is stored properly. Keep Maeve on the station, and bring me the recorded times and initials once you’ve checked the log. I’ll make no decision about responsibility until I’ve seen them."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. Maeve has the station. I’ll check the handoff entries now and bring you the exact times and initials recorded—nothing beyond what the log confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "Proceed. I’ll verify the milk and counter while you review the log. Bring me the entries exactly as recorded; we’ll compare them before deciding what happened."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood, Bernard. I’ll check the log against the handoff entries and bring you only the times and initials it actually records."
+        ],
+        [
+          "Bernard Lowe",
+          "I’ve checked the milk and the counter; both are in order now. Bring me the handoff entries when you’ve verified them. I’ll decide what happened from the record, not speculation."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m checking the log now, Bernard. I don’t have verified times or initials to report yet, so I won’t guess. I’ll bring you the entries exactly as they’re recorded once I’ve confirmed them."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Finish checking the handoff log and bring me whatever entries it actually contains. If the times or initials are missing, report that plainly—don’t fill in gaps. Keep Maeve on the station while you check; I won’t assign responsibility until I’ve reviewed the record."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’m ready to report what the log confirms, Bernard, but I don’t have its entries here to verify. I won’t invent times or initials. Could you bring me the handoff log?"
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        73,
+        19
+      ],
+      "pronunciato": "☕🥛",
+      "description": "working as a barista at Hobbs Cafe with Dolores (checking milk and other drink ingredients) @ the Ville:Hobbs Cafe:cafe:refrigerator",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:54:00"
+  }
+}

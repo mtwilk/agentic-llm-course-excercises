@@ -1,0 +1,84 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🔑",
+      "description": "opening Hobbs Cafe and organizing the counter for the day (unlocking the cafe entrance) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        75,
+        26
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the counter and machines for opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. All set? I’ll finish getting my apron on, then we can get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Yes, all set. I’ll wipe down the counters and check the machines while you finish with your apron."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m all set with my apron—I'll stock the cups and join you at the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll get the machines warmed up and finish wiping the counter. Let me know when the cups are stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "The cups are stocked. I’ll check the lids and napkins, then we should be ready to open."
+        ],
+        [
+          "Maeve Millay",
+          "Great, thanks. I’ll finish checking the machines, and then we’ll be ready to open."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "preparing the counter and machines for opening @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. All set? I’ll finish getting my apron on, then we can get the counter ready."
+        ],
+        [
+          "Maeve Millay",
+          "Morning. Yes, all set. I’ll wipe down the counters and check the machines while you finish with your apron."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’m all set with my apron—I'll stock the cups and join you at the counter."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll get the machines warmed up and finish wiping the counter. Let me know when the cups are stocked."
+        ],
+        [
+          "Dolores Abernathy",
+          "The cups are stocked. I’ll check the lids and napkins, then we should be ready to open."
+        ],
+        [
+          "Maeve Millay",
+          "Great, thanks. I’ll finish checking the machines, and then we’ll be ready to open."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:01:30"
+  }
+}

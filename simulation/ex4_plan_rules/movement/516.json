@@ -1,0 +1,116 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing café-opening preparations by checking pastry labels and wiping the counter for inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the café opens shortly. Finish your sandwich and check the pastry labels, then wipe down the counter—I’ll be inspecting both before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish my sandwich, check the pastry labels, and wipe down the counter before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Call me over when you’re finished. I’ll check the labels and counter before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished my sandwich. I’ll check the pastry labels and wipe down the counter now, then call you over."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Check every label against the items, and make sure the counter is streak-free. Call me when you’re done; I’ll inspect both before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check each label against the items, wipe the counter until it’s streak-free, and call you over when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it, Dolores. I expect both checks done before opening—call me when you're ready for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check every label against the pastries and wipe the counter until it’s streak-free. I’ll call you over as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it, Dolores. I’ll be at the counter—call me when both checks are actually finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked each label against the pastries and wiped the counter until it’s streak-free. It’s ready for your inspection, Bernard."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "finishing café-opening preparations by checking pastry labels and wiping the counter for inspection @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores, the café opens shortly. Finish your sandwich and check the pastry labels, then wipe down the counter—I’ll be inspecting both before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll finish my sandwich, check the pastry labels, and wipe down the counter before you inspect."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Call me over when you’re finished. I’ll check the labels and counter before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished my sandwich. I’ll check the pastry labels and wipe down the counter now, then call you over."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Check every label against the items, and make sure the counter is streak-free. Call me when you’re done; I’ll inspect both before we open."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll check each label against the items, wipe the counter until it’s streak-free, and call you over when I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then get on with it, Dolores. I expect both checks done before opening—call me when you're ready for inspection."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Bernard. I’ll check every label against the pastries and wipe the counter until it’s streak-free. I’ll call you over as soon as I’m finished."
+        ],
+        [
+          "Bernard Lowe",
+          "Then do it, Dolores. I’ll be at the counter—call me when both checks are actually finished."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve checked each label against the pastries and wiped the counter until it’s streak-free. It’s ready for your inspection, Bernard."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "☕🥛",
+      "description": "working as a barista at Hobbs Cafe and serving customers (steaming milk at the Hobbs Cafe espresso machine) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:25:00"
+  }
+}

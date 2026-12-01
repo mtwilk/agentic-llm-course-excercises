@@ -1,0 +1,34 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        82,
+        14
+      ],
+      "pronunciato": "🧥🚶",
+      "description": "waking, washing, and getting dressed before walking to Hobbs Cafe (gathering keys and coat) @ the Ville:Bernard Lowe's apartment:bathroom:shower",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        117,
+        51
+      ],
+      "pronunciato": "🌅☕",
+      "description": "waking up, getting ready, having breakfast, and walking to Hobbs Cafe (gathering work belongings) @ the Ville:Hobbs Cafe:cafe:cooking area",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        100,
+        45
+      ],
+      "pronunciato": "🍳🚶",
+      "description": "Waking up, having breakfast, and walking to Hobbs Cafe (walking to Hobbs Cafe) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 07:43:10"
+  }
+}

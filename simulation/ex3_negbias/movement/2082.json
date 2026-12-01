@@ -1,0 +1,47 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        72,
+        24
+      ],
+      "pronunciato": "💬",
+      "description": "finishing a water break before checking the counter and stock for inspection @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Bernard Lowe",
+          "Dolores. How long have you been on break? Finish your water, then check the counter and supplies. I’ll inspect them when you’re done."
+        ],
+        [
+          "Dolores Abernathy",
+          "Just a few minutes, sir. I’ll finish my water, then check the counter and supplies and let you know when they’re ready for inspection."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Check the stock levels as well as the counter. I’ll inspect everything before we open."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        76,
+        22
+      ],
+      "pronunciato": "🍽️💧",
+      "description": "taking a break and having a meal at Hobbs Cafe (drinking water) @ the Ville:Hobbs Cafe:cafe:cafe customer seating",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "🍽️💧",
+      "description": "Taking a lunch break during her shift (drinking water) @ the Ville:Hobbs Cafe:cafe:kitchen sink",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 12:46:00"
+  }
+}

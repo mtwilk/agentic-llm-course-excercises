@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating pastry label checks, cup restocking, and counter cleaning before opening @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is fully stocked, and I’ve accounted for all the labels and quantities. I’m restocking cups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll check the labels myself. Make sure the counter is wiped down before we open—there’s no point in stocking the case if the front looks careless."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll wipe down the counter before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll verify the labels and inspect the counter before we open. Keep the cups stocked, and don’t leave any streaks behind."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the cups stocked and make sure the counter is streak-free."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕👩‍🍳",
+      "description": "starting her barista shift and preparing the cafe for customers (putting on an apron in the Hobbs Cafe staff room) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Maeve Millay": {
+      "movement": [
+        75,
+        20
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating pastry label checks, cup restocking, and counter cleaning before opening @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Maeve Millay",
+          "Morning, Bernard. The pastry case is fully stocked, and I’ve accounted for all the labels and quantities. I’m restocking cups now."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll check the labels myself. Make sure the counter is wiped down before we open—there’s no point in stocking the case if the front looks careless."
+        ],
+        [
+          "Maeve Millay",
+          "Of course. I’ll wipe down the counter before we open."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll verify the labels and inspect the counter before we open. Keep the cups stocked, and don’t leave any streaks behind."
+        ],
+        [
+          "Maeve Millay",
+          "Understood. I’ll keep the cups stocked and make sure the counter is streak-free."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 08:05:20"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "👀☕",
+      "description": "monitoring the baristas and managing cafe operations (noting unresolved operational issues) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks and washing dishes together while orders remain steady @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ve got the brewed coffee and tea orders covered. Let me know when you’ve cleared the espresso area, and I can help with the dishes."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m nearly done clearing the espresso area and wiping it down. I’ll let you know when it’s ready, then we can tackle the dishes together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep the coffee and tea orders moving, and once you’re ready we can clear the dishes together."
+        ],
+        [
+          "Maeve Millay",
+          "The espresso area’s clear and wiped down now. Let’s get the dishes together while the orders are steady."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great. I’ll bring the dishes over to the sink, and we can wash and dry them together. Let me know if you need me to take a different part."
+        ],
+        [
+          "Maeve Millay",
+          "That works—I'll wash while you dry and stack them. We should be caught up in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll dry and stack as you wash, and I’ll keep an eye on the coffee and tea orders too. We’ll let each other know if anything changes."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep washing and let you know if the orders pick up or we need to switch tasks. We’re making good progress."
+        ],
+        [
+          "Dolores Abernathy",
+          "We are making good progress. I’ll keep drying and stacking, and I’ll let you know if the coffee and tea orders pick up."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep washing while you dry and stack. The orders are still steady here, so we should be able to finish the dishes without switching tasks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep drying and stacking while you wash; once these are done, we’ll be caught up. Thanks for keeping me posted."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "coordinating café tasks and washing dishes together while orders remain steady @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Maeve, I’ve got the brewed coffee and tea orders covered. Let me know when you’ve cleared the espresso area, and I can help with the dishes."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’m nearly done clearing the espresso area and wiping it down. I’ll let you know when it’s ready, then we can tackle the dishes together."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep the coffee and tea orders moving, and once you’re ready we can clear the dishes together."
+        ],
+        [
+          "Maeve Millay",
+          "The espresso area’s clear and wiped down now. Let’s get the dishes together while the orders are steady."
+        ],
+        [
+          "Dolores Abernathy",
+          "Great. I’ll bring the dishes over to the sink, and we can wash and dry them together. Let me know if you need me to take a different part."
+        ],
+        [
+          "Maeve Millay",
+          "That works—I'll wash while you dry and stack them. We should be caught up in no time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Perfect. I’ll dry and stack as you wash, and I’ll keep an eye on the coffee and tea orders too. We’ll let each other know if anything changes."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep washing and let you know if the orders pick up or we need to switch tasks. We’re making good progress."
+        ],
+        [
+          "Dolores Abernathy",
+          "We are making good progress. I’ll keep drying and stacking, and I’ll let you know if the coffee and tea orders pick up."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks. I’ll keep washing while you dry and stack. The orders are still steady here, so we should be able to finish the dishes without switching tasks."
+        ],
+        [
+          "Dolores Abernathy",
+          "Sounds good. I’ll keep drying and stacking while you wash; once these are done, we’ll be caught up. Thanks for keeping me posted."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:57:40"
+  }
+}

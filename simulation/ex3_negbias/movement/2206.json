@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕👀",
+      "description": "monitoring the baristas and managing cafe operations (checking the service queue) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        77,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups while coordinating coffee supplies and orders @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m set up for drinks and serving. How are the cups and coffee supplies looking? I can restock anything you need."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Coffee supplies look good, but we’re getting low on cups. Could you restock those while I finish checking the coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure, I’ll restock the cups now and let you know when they’re topped up."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll finish checking the coffee supplies and keep an eye on the orders. Let me know when the cups are topped up."
+        ],
+        [
+          "Dolores Abernathy",
+          "The cups are topped up now. Thanks for keeping an eye on the orders—I’ll get back to serving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "restocking cups while coordinating coffee supplies and orders @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Morning, Maeve. I’m set up for drinks and serving. How are the cups and coffee supplies looking? I can restock anything you need."
+        ],
+        [
+          "Maeve Millay",
+          "Morning, Dolores. Coffee supplies look good, but we’re getting low on cups. Could you restock those while I finish checking the coffee?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Sure, I’ll restock the cups now and let you know when they’re topped up."
+        ],
+        [
+          "Maeve Millay",
+          "Thanks, Dolores. I’ll finish checking the coffee supplies and keep an eye on the orders. Let me know when the cups are topped up."
+        ],
+        [
+          "Dolores Abernathy",
+          "The cups are topped up now. Thanks for keeping an eye on the orders—I’ll get back to serving."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 13:06:40"
+  }
+}

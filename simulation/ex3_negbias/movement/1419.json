@@ -1,0 +1,76 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "☕️👀",
+      "description": "monitoring drink preparation and keeping cafe operations on track (coordinating barista coverage across stations) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        81,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "checking cups and lids while finishing drinks and cleaning the station @ \u003cpersona\u003e Maeve Millay",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The counter’s looking good. I’ve got the drinks covered—are you nearly finished with the station, or is there anything you want me to take care of?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Almost finished—I just need to wipe down the last bit of the station and check the supplies. Could you see if we’re set on cups and lids while you’re there?"
+        ],
+        [
+          "Maeve Millay",
+          "Sure—I’ll check the cups and lids now, then let you know if we’re running low."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish wiping down the station and check the rest of the supplies. Let me know how we’re doing on cups and lids."
+        ],
+        [
+          "Maeve Millay",
+          "I checked—we’ve got enough cups and lids for now. I’ll keep an eye on them while I finish these drinks."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "checking cups and lids while finishing drinks and cleaning the station @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Maeve Millay",
+          "The counter’s looking good. I’ve got the drinks covered—are you nearly finished with the station, or is there anything you want me to take care of?"
+        ],
+        [
+          "Dolores Abernathy",
+          "Almost finished—I just need to wipe down the last bit of the station and check the supplies. Could you see if we’re set on cups and lids while you’re there?"
+        ],
+        [
+          "Maeve Millay",
+          "Sure—I’ll check the cups and lids now, then let you know if we’re running low."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thanks. I’ll finish wiping down the station and check the rest of the supplies. Let me know how we’re doing on cups and lids."
+        ],
+        [
+          "Maeve Millay",
+          "I checked—we’ve got enough cups and lids for now. I’ll keep an eye on them while I finish these drinks."
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 10:55:30"
+  }
+}

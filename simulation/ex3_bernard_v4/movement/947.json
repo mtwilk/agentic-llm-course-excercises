@@ -1,0 +1,164 @@
+{
+  "persona": {
+    "Bernard Lowe": {
+      "movement": [
+        80,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing a handoff log cautiously, marking unclear entries and withholding blame while keeping service moving and ensuring proper milk storage @ \u003cpersona\u003e Dolores Abernathy",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I’m keeping service moving while you inspect. Could I review the handoff log with you before we decide who was responsible yesterday? I want to report only what the entries actually confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Keep the orders moving; I’ll bring you the handoff log. We’ll check the recorded times and initials against what we can verify, and we won’t assign responsibility until I’ve reviewed the evidence."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll keep the orders moving. When you bring the log, I’ll compare the entries with what we can verify and report only what the records support."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Here’s the log. Compare the times and initials with what we can verify, and keep the counter covered while you do. I’ll review it before we decide anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep the counter covered and check the times and initials carefully. I’ll note anything missing and report only what the log actually confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Mark any missing or unclear entries, and bring me the verified times and initials when you’re done. I’ll review them before we decide what happened; keep service moving in the meantime."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish checking the entries, mark anything missing or unclear, and bring you only the times and initials the log confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the orders moving, and bring me the confirmed times and initials when you’re done. I’ll review the entries before we draw any conclusions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the counter covered and finish checking the entries. I won’t draw conclusions where the times or initials are missing or unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Don’t guess at what the log doesn’t show. Finish the check and bring me the confirmed times and initials; I’ll keep an eye on the counter. We won’t assign blame until I’ve reviewed the entries."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish checking the entries and bring you the confirmed times and initials. I’ll mark anything missing or unclear rather than guess."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the check and bring me the confirmed entries as soon as you’re done. I’ll keep watch on the counter; don’t let the orders stall."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished checking, Mr. Lowe. I can’t report a specific time or set of initials as confirmed from the entries I reviewed, so I’ve marked those details missing or unclear rather than guess. The log doesn’t let me assign responsibility; you can review the marked entries while I keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "So the log tells us nothing useful. Leave the unclear entries marked; don’t invent an answer just to fill the gap. I’ll review them myself. Keep the orders moving, and make sure the milk is stored properly this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll make sure the milk is stored properly and keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll check the milk and counter on my next round. Keep service moving."
+        ]
+      ]
+    },
+    "Dolores Abernathy": {
+      "movement": [
+        79,
+        19
+      ],
+      "pronunciato": "💬",
+      "description": "reviewing a handoff log cautiously, marking unclear entries and withholding blame while keeping service moving and ensuring proper milk storage @ \u003cpersona\u003e Bernard Lowe",
+      "chat": [
+        [
+          "Dolores Abernathy",
+          "Mr. Lowe, I’m keeping service moving while you inspect. Could I review the handoff log with you before we decide who was responsible yesterday? I want to report only what the entries actually confirm."
+        ],
+        [
+          "Bernard Lowe",
+          "Yes. Keep the orders moving; I’ll bring you the handoff log. We’ll check the recorded times and initials against what we can verify, and we won’t assign responsibility until I’ve reviewed the evidence."
+        ],
+        [
+          "Dolores Abernathy",
+          "Thank you. I’ll keep the orders moving. When you bring the log, I’ll compare the entries with what we can verify and report only what the records support."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Here’s the log. Compare the times and initials with what we can verify, and keep the counter covered while you do. I’ll review it before we decide anything."
+        ],
+        [
+          "Dolores Abernathy",
+          "All right. I’ll keep the counter covered and check the times and initials carefully. I’ll note anything missing and report only what the log actually confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Mark any missing or unclear entries, and bring me the verified times and initials when you’re done. I’ll review them before we decide what happened; keep service moving in the meantime."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll finish checking the entries, mark anything missing or unclear, and bring you only the times and initials the log confirms."
+        ],
+        [
+          "Bernard Lowe",
+          "All right. Keep the orders moving, and bring me the confirmed times and initials when you’re done. I’ll review the entries before we draw any conclusions."
+        ],
+        [
+          "Dolores Abernathy",
+          "Understood. I’ll keep the counter covered and finish checking the entries. I won’t draw conclusions where the times or initials are missing or unclear."
+        ],
+        [
+          "Bernard Lowe",
+          "Fine. Don’t guess at what the log doesn’t show. Finish the check and bring me the confirmed times and initials; I’ll keep an eye on the counter. We won’t assign blame until I’ve reviewed the entries."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll finish checking the entries and bring you the confirmed times and initials. I’ll mark anything missing or unclear rather than guess."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. Finish the check and bring me the confirmed entries as soon as you’re done. I’ll keep watch on the counter; don’t let the orders stall."
+        ],
+        [
+          "Dolores Abernathy",
+          "I’ve finished checking, Mr. Lowe. I can’t report a specific time or set of initials as confirmed from the entries I reviewed, so I’ve marked those details missing or unclear rather than guess. The log doesn’t let me assign responsibility; you can review the marked entries while I keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "So the log tells us nothing useful. Leave the unclear entries marked; don’t invent an answer just to fill the gap. I’ll review them myself. Keep the orders moving, and make sure the milk is stored properly this time."
+        ],
+        [
+          "Dolores Abernathy",
+          "Yes, Mr. Lowe. I’ll make sure the milk is stored properly and keep the orders moving."
+        ],
+        [
+          "Bernard Lowe",
+          "Good. I’ll check the milk and counter on my next round. Keep service moving."
+        ]
+      ]
+    },
+    "Maeve Millay": {
+      "movement": [
+        78,
+        19
+      ],
+      "pronunciato": "☕🥤",
+      "description": "serving customers and preparing drinks at Hobbs Cafe (assembling and finishing drinks) @ the Ville:Hobbs Cafe:cafe:behind the cafe counter",
+      "chat": null
+    }
+  },
+  "meta": {
+    "curr_time": "February 13, 2023, 09:36:50"
+  }
+}
